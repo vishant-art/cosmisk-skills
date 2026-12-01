@@ -1,0 +1,8 @@
+# Regexes for hits that are safe in this repo. A hit is ignored if the matched
+# text matches any line below. Keep this list short and specific.
+
+# Placeholder ad account ids made of zeros, used in docs
+^act_[0]+$
+
+# Your public contact address, if you publish one on purpose
+^contact@your-public-domain\.com$

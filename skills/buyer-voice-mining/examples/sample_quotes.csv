@@ -1,0 +1,10 @@
+id,person,side,country,source_url,date,verified,themes,quote
+1,Founder A (skincare),buyer,India,https://example.com/post-1,2026-09-01,y,fixed fee risk; wants shared risk,"They get paid the same whether we sell or not."
+2,Founder A (skincare),buyer,India,https://example.com/post-1,2026-09-01,y,fixed fee risk,"Why can't the agency take some of the risk too?"
+3,Founder B (apparel),buyer,India,https://example.com/post-2,2026-09-08,y,roas vs real sales,"The dashboard looked great. Our bank account did not."
+4,Founder B (apparel),buyer,India,https://example.com/post-2,2026-09-08,y,junior staff and template,"The pitch was made for us. The work was the same for everyone."
+5,Marketing head C (home decor),buyer,India,https://example.com/review-3,2026-04-29,y,senior people and fast replies,"They answered on Slack within the hour, every time."
+6,Founder D (supplements),buyer,US,https://example.com/thread-4,2026-03-11,y,roas vs real sales; in-house does as well,"We took ads back in-house and sales went up."
+7,Founder E (tea),buyer,India,https://example.com/post-5,2026-01-16,n,junior staff and template,"They put an intern on our account."
+8,Agency owner F,vendor,India,https://example.com/post-6,2026-10-02,y,fixed fee risk,"Retainers are fair because results depend on the product."
+9,Founder B (apparel),buyer,India,https://example.com/post-2-repost,2026-09-09,y,roas vs real sales,"The dashboard looked great. Our bank account did not."

@@ -1,0 +1,9 @@
+id,type,source,concept,look,hook_family,opening_hook,treatment,funnel
+PS-01,ugc,C1 lifter,Is your protein real?,1,doubt,"""Your tub says 24g protein. Has anyone checked?""",talk into proof,tof
+PS-02,ugc,C1 lifter,Is your protein real?,2,switch,"""I stopped buying from random sellers after this.""",talk into proof,tof
+PS-03,ugc,C1 lifter,Is your protein real?,3,proof-first,"Opens on the report: ""This is the report for what I drink.""",proof first,mof
+PS-04,ugc,C2 beginner,What do I buy first?,1,warning,"""Just joined the gym? Don't buy protein yet.""",talk into proof,tof
+PS-05,ugc,C2 beginner,What do I buy first?,1,warning,"""Nobody told me protein could be fake.""",talk into proof,tof
+PS-06,format,all creators,Five people one reason,mixed,consensus,"Rapid cut of 5 faces: ""I check the report.""",mash-up,tof
+PS-07,format,app + reactions,Screen zoom on the report,n/a,proof-first,Finger rubs the screen and the report zooms in,screen zoom,mof
+PS-08,format,b-roll + graphics,Festival offer,1,offer,Built around the confirmed live offer,offer graphics,bof

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad storyboard</title>
+<!-- Example only: Brightpath Loans is a made-up brand. Replace frames, lines and notes with your own. -->
+<style>
+:root{--bg:#F6F7FB;--panel:#FFFFFF;--fg:#0E1220;--muted:#4F566B;--line:#DFE3EF;--accent:#4A35C9;--chip:#ECEBFB;
+--ft:#2F6E94;--mg:#8A5A00;--mix:#7A3F86;--three:#2E7D4F}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1220;--panel:#171C2E;--fg:#EDEFF7;--muted:#A6ADC4;--line:#2A3150;--accent:#A99BFF;--chip:#242A4A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 16px 72px;display:flex;flex-direction:column;gap:30px}
+.eb{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;margin:6px 0 0}
+h2{font-size:22px;margin:0 0 10px}
+.lede{color:var(--muted);max-width:72ch;margin:10px 0 0}
+.bar{display:flex;height:40px;border-radius:6px;overflow:hidden;gap:2px;margin-top:14px}
+.seg{display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;font-weight:600}
+.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.f{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.f .img{width:100%;aspect-ratio:9/16;border-radius:10px;background:var(--line);display:flex;align-items:center;justify-content:center;color:var(--fg);font-size:12px}
+.f img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.k{font:600 11px ui-monospace,Menlo,monospace;color:#fff;padding:3px 8px;border-radius:999px}
+.k.ft{background:var(--ft)}.k.mg{background:var(--mg)}.k.mix{background:var(--mix)}.k.three{background:var(--three)}
+.t{font:500 12px ui-monospace,Menlo,monospace;color:var(--muted)}
+.vo{font-weight:600}
+.f p{margin:0;font-size:14px;color:var(--muted)}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+th,td{border-top:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.note h3{margin:0 0 6px;font-size:16px}.note p{margin:0;color:var(--muted);font-size:14px}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.notes{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+  <div class="eb">Example: Brightpath Loans · ad B1 · 1080x1920 · 5.3 s · 30 fps</div>
+  <h1>"One lender at a time" vs "every offer first": storyboard</h1>
+  <p class="lede">Line: "The old way, you visit one lender at a time. With Brightpath, see every offer first, then choose." The old way is a 3D miniature street. The new way is a motion graphic with every offer on one screen. The phone flying to camera links the two halves.</p>
+  <div class="bar" aria-label="Timeline, 5.3 seconds">
+    <div class="seg" style="flex:1.6;background:var(--three)">3D</div>
+    <div class="seg" style="flex:.8;background:var(--mix)">Transition</div>
+    <div class="seg" style="flex:2.9;background:var(--mg)">Motion graphic</div>
+  </div>
+  <div class="ticks"><span>0 s</span><span>2.5 s</span><span>5.3 s</span></div>
+  <div class="legend"><span><i style="background:var(--three)"></i>3D</span><span><i style="background:var(--mix)"></i>Transition</span><span><i style="background:var(--mg)"></i>Motion graphic</span><span><i style="background:var(--ft)"></i>Footage</span></div>
+</header>
+
+<section>
+  <h2>Frames</h2>
+  <div class="grid">
+    <div class="f"><div class="img">Frame 1</div><div class="meta"><span class="k three">3D</span><span class="t">0.0-0.8 s</span></div><div class="vo">"The old way, you visit..."</div><p>Miniature street, three banks. A man leaves Bank A and its "1 offer" chip greys out. Dark pill on top: "OLD WAY: one lender at a time".</p></div>
+    <div class="f"><div class="img">Frame 2</div><div class="meta"><span class="k three">3D</span><span class="t">0.8-1.6 s</span></div><div class="vo">"...one lender at a time."</div><p>Camera pushes in as he reaches Bank B. Another "1 offer" chip pops with a soft click.</p></div>
+    <div class="f"><div class="img">Frame 3</div><div class="meta"><span class="k mix">3D to MG</span><span class="t">1.6-2.4 s</span></div><div class="vo">"With Brightpath,"</div><p>He lifts his phone. It flies to camera over 10 frames until the screen fills the frame. The screen colour matches the next background, so there is no cut.</p></div>
+    <div class="f"><div class="img">Frame 4</div><div class="meta"><span class="k mg">MG</span><span class="t">2.4-3.6 s</span></div><div class="vo">"see every offer first,"</div><p>White pill writes on: "BRIGHTPATH WAY: every offer first". Five lender rows cascade in, 4 frames apart.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Beat sheet (30 fps)</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Timecode</th><th>Said</th><th>On screen</th><th>Motion and sound</th></tr>
+    <tr><td>0.0-0.8 s</td><td>"The old way, you visit..."</td><td>Street, Bank A chip greys</td><td>Slow push-in; footsteps</td></tr>
+    <tr><td>0.8-1.6 s</td><td>"...one lender at a time."</td><td>Bank B chip pops</td><td>Chip pop 6 frames; click</td></tr>
+    <tr><td>1.6-2.4 s</td><td>"With Brightpath,"</td><td>Phone flies to camera</td><td>10 frames; whoosh</td></tr>
+    <tr><td>2.4-3.6 s</td><td>"see every offer first,"</td><td>Pill and five rows</td><td>Rows 4 frames apart; light tick each</td></tr>
+    <tr><td>3.6-5.3 s</td><td>"then choose." + hold</td><td>Lender A row fills, button appears</td><td>Tap sound; hold 0.4 s</td></tr>
+  </table></div>
+</section>
+
+<h2>Design notes</h2>
+<section class="notes">
+  <div class="note"><h3>The mirror</h3><p>Dark "old way" pill on the left half, white "Brightpath way" pill on the right. Same position, same size.</p></div>
+  <div class="note"><h3>Claims</h3><p>The old-way side shows "1 offer" chips with no rates. Rates on the Brightpath side match the live app on the day of the edit.</p></div>
+  <div class="note"><h3>Safe zones</h3><p>All text clear of the top 14%, the bottom 20% and the right-side buttons.</p></div>
+</section>
+</div></body>
+</html>

@@ -1,0 +1,7 @@
+id,source,applied,last_contact,stage,next_action,next_action_date,screen,call,task,reference
+C001,post,2026-11-03,2026-11-05,task,score task,2026-11-19,4/4/3,4/5/4/4,5/4/4/4,
+C002,outreach,2026-11-04,2026-11-06,call,book debrief,2026-11-18,4/3/4,3/4/3/4,,
+C003,post,2026-11-05,2026-11-17,task,score task,2026-11-21,4/4/4,4/4/5/4,5/4/2/5,
+C004,post,2026-11-10,2026-11-10,screen,score screen,2026-11-12,,,,
+C005,post,2026-11-12,2026-11-13,screen,score screen,2026-11-14,3/3/2,,,
+C006,outreach,2026-11-06,2026-11-14,reference,reference call,2026-11-20,4/4/4,5/4/4/4,4/5/4/5,yes

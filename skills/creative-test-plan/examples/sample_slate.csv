@@ -1,0 +1,11 @@
+id,kind,angle,persona,awareness,format,owner,raw_sources,proof_by_s,hooks
+C1,creator,A1 rushed commuter,working adult,problem,talk into demo,CR1,,6,3
+C2,creator,A2 chlorine-dry hair,swimmer,solution,demo,CR2,,5,3
+C3,creator,A3 liquids limit,traveller,solution,talk into demo,CR3,,7,3
+C4,creator,A4 too many steps,beginner,unaware,vlog into demo,CR4,,8,3
+E5,editor,A1 rushed commuter,working adult,solution,split screen,,CR1+CR2,3,2
+E6,editor,A5 monsoon frizz,working adult,unaware,still frames into demo,,CR1+CR3,7,2
+E7,editor,A4 too many steps,beginner,problem,us vs old way,,CR2+CR3,6,2
+E8,editor,all,mixed,product,multi-creator mash-up,,CR1+CR2+CR3+CR4,4,2
+E9,editor,A4 too many steps,beginner,problem,green screen,,CR1+CR4,7,2
+E10,editor,A2 chlorine-dry hair,swimmer,product,listicle over macro,,CR2+CR3,5,2

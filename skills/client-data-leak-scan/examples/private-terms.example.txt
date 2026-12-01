@@ -1,0 +1,23 @@
+# Private terms for leak_scan.py, one per line. Lines starting with # are ignored.
+# Matching is whole-word and case-insensitive. Keep the real file OUT of the repo
+# (for example in your home folder) and point to it with --terms or LEAK_SCAN_TERMS.
+
+# Client and brand names (add every spelling: one word, two words, with accents)
+Example Brand
+examplebrand
+Example Brand Co
+
+# Client staff and your own team
+Jane Client
+John Teammate
+
+# Competitor names the client named in private
+Rival Brand
+
+# Campaign and ad set names copied from live accounts
+SALE_CBO_CATALOG_IN
+Winter Push Prospecting
+
+# Real figures that must not appear (exact strings as they were written)
+4,52,310
+12.7 ROAS

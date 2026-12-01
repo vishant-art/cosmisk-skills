@@ -48,8 +48,14 @@ MD
   git -C "$dst" add -A
   git -C "$dst" -c user.name=Cosmisk -c user.email=noreply@cosmisk.com commit -q -m "Sync from cosmisk-skills" || echo "$n: no changes"
   if ! gh repo view "$OWNER/$n" >/dev/null 2>&1; then
-    gh repo create "$OWNER/$n" --public --source="$dst" --remote=origin --push --description "$(echo "$what" | cut -c1-340)" >/dev/null
+    # GitHub refuses repo creation after ~9 in a row; retry with waits and space out new repos.
+    for try in 1 2 3 4 5 6 7 8 9 10; do
+      gh repo create "$OWNER/$n" --public --source="$dst" --remote=origin --push --description "$(echo "$what" | cut -c1-340)" >/dev/null 2>&1 && break
+      gh repo view "$OWNER/$n" >/dev/null 2>&1 && { git -C "$dst" remote get-url origin >/dev/null 2>&1 || git -C "$dst" remote add origin "https://github.com/$OWNER/$n.git"; git -C "$dst" push -q -u origin main; break; }
+      echo "$n: create refused (try $try), waiting ${RETRY_WAIT:-300}s" >&2; sleep "${RETRY_WAIT:-300}"
+    done
     gh repo edit "$OWNER/$n" --add-topic claude-code --add-topic claude-skills --add-topic meta-ads >/dev/null
+    sleep "${CREATE_GAP:-60}"
   else
     git -C "$dst" push -q origin main
   fi

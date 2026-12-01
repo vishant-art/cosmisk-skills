@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Growth plan</title>
+<style>
+/* Placeholder data for an example brand. Replace MONTHS, the KPI tiles and every table. */
+:root{--bg:#f6f7f9;--panel:#fff;--ink:#1c1d20;--soft:#5d6068;--line:#e2e4e8;--actual:#2f7d6d;--plan:#c2562f}
+@media (prefers-color-scheme:dark){:root{--bg:#161412;--panel:#201d1a;--ink:#f2eee7;--soft:#b2a99c;--line:#36312b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+section{padding:32px 16px;border-bottom:1px solid var(--line)}
+.w{max-width:1100px;margin:0 auto}
+h1{font-size:32px;margin:0 0 6px}h2{font-size:24px;margin:0 0 8px}
+.sub{color:var(--soft);max-width:65ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:26px}.kpi span{color:var(--soft);font-size:14px}
+.climb{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end;height:240px;margin-top:24px;border-bottom:2px solid var(--ink)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar{width:100%;border-radius:8px 8px 0 0;background:var(--actual)}
+.bar.plan{background:repeating-linear-gradient(135deg,var(--plan) 0 8px,color-mix(in srgb,var(--plan) 70%,var(--bg)) 8px 16px)}
+.val{font-weight:700;margin-bottom:4px;font-size:14px}
+.mon{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;text-align:center;font-size:14px;padding-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600}
+.scroll{overflow-x:auto}
+ol li{margin-bottom:6px}
+.note{font-size:13px;color:var(--soft)}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.climb{height:180px}.val{font-size:11px}}
+</style>
+</head>
+<body>
+<section><div class="w">
+  <h1>Example brand: plan to reach 75 lakh a month in three months</h1>
+  <p class="sub">Prepared [date]. Sales are store net sales; spend is Meta.</p>
+  <div class="kpis">
+    <div class="kpi"><b>36L</b><span>last month's sales, best so far</span></div>
+    <div class="kpi"><b>1.9L/day</b><span>sales on 70k/day spend, best 10-day run</span></div>
+    <div class="kpi"><b>83k/day</b><span>ad spend needed at 3.0</span></div>
+    <div class="kpi"><b>10,900</b><span>units a month at 1.6 units per order</span></div>
+  </div>
+  <div class="climb" id="climb"></div>
+  <div class="mon" id="mon"></div>
+  <p class="note">Solid bars are actual months. Striped bars are targets.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>What the target needs</h2>
+  <ul>
+    <li><b>Spend:</b> 75L in 30 days is 2.5L of sales a day. At 3.0 that is 83k a day of spend.</li>
+    <li><b>Profit check:</b> the main offer breaks even at 2.6. The plan lifts the ratio to 3.0 with packs and creator ads.</li>
+    <li><b>Stock:</b> 6,800 orders x 1.6 units = about 10,900 units. Reorder by [date] for a 40-day lead time.</li>
+    <li><b>New ads:</b> 6 winners live, 18-day life, 1 in 5 hit rate = about 12 new ads a week.</li>
+  </ul>
+</div></section>
+
+<section><div class="w">
+  <h2>Month by month targets</h2>
+  <div class="scroll"><table>
+    <tr><th>Period</th><th>Offer</th><th>Daily spend</th><th>Daily sales target</th><th>Month target</th></tr>
+    <tr><td>Month 1, weeks 1-2</td><td>Single product, stock low</td><td>20-30k</td><td>60-90k</td><td rowspan="2">30-35L</td></tr>
+    <tr><td>Month 1, weeks 3-4</td><td>Main offer back when stock lands</td><td>40k rising to 70k</td><td>1.2-2L</td></tr>
+    <tr><td>Month 2</td><td>Packs + holiday sale</td><td>60-75k</td><td>1.8-2L</td><td>55-60L</td></tr>
+    <tr><td>Month 3</td><td>Packs + gifting week</td><td>80-90k</td><td>2.5L</td><td>75L</td></tr>
+  </table></div>
+  <p>Month 1 cannot reach 75L: two weeks have low stock for the main offer.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>Gates and stop rule</h2>
+  <ol>
+    <li>Week 1: fix copy, page and tracking. Gate: page visits 85%+ of clicks.</li>
+    <li>Weeks 2-3: test new ads. Gate: one ad at or under [X] per order.</li>
+    <li>Weeks 4+: raise spend 20% at a time while the 3-day and 7-day store ratio stay above 3.0.</li>
+  </ol>
+  <p><b>Stop rule:</b> if no ad reaches [X] per order by week 6, pause new spend and fix product, price or page first.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>What we need from the brand</h2>
+  <ol>
+    <li>Stock in hand today, and the exact arrival date of the next batch.</li>
+    <li>Approval to reorder [N] units this week.</li>
+    <li>The new price and the hour the site changes, so ad copy changes the same hour.</li>
+    <li>Monthly creator budget, and who signs creators.</li>
+    <li>Real unit, gift and shipping costs, to confirm the break-even.</li>
+  </ol>
+</div></section>
+<script>
+const MONTHS=[["M-3",22,0],["M-2",27,0],["M-1",36,0],["M1",33,1],["M2",58,1],["M3",75,1]];
+const top=Math.max(...MONTHS.map(m=>m[1]));
+document.getElementById('climb').innerHTML=MONTHS.map(m=>`<div class="col"><div class="val">${m[1]+'L'}</div><div class="bar${m[2]?' plan':''}" style="height:${m[1]/top*85}%"></div></div>`).join('');
+document.getElementById('mon').innerHTML=MONTHS.map(m=>`<div>${m[0]}</div>`).join('');
+</script>
+</body>
+</html>

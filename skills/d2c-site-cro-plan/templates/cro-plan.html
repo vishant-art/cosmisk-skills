@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Site CRO plan</title>
+<style>
+/* Placeholder content for a made-up store. Replace text, screenshot slots and the change list. */
+:root{--bg:#f5f6f7;--panel:#fff;--ink:#1c1b19;--soft:#67625a;--line:#e1e3e6;--today:#b8322a;--ref:#2c7a4b;--p1:#a12a23}
+@media (prefers-color-scheme:dark){:root{--bg:#151412;--panel:#1f1d1a;--ink:#f1ede6;--soft:#b0a89b;--line:#35302a;--p1:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px}
+h1{font-size:30px;margin:0 0 8px}h2{font-size:23px;margin:36px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.sub{color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px;text-align:center;font-size:13px}
+.shot .frame{aspect-ratio:9/19;border-radius:10px;background:var(--line);display:grid;place-items:center;color:var(--soft)}
+.tag{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:99px;color:#fff;font-weight:600}
+.tag.today{background:var(--today)}.tag.ref{background:var(--ref)}
+dl{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;margin:8px 0}
+dt{font-weight:700}dd{margin:0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft)}
+.p1{font-weight:700;color:var(--p1)}
+.note{font-size:13px;color:var(--soft)}
+@media(max-width:600px){.shots{grid-template-columns:1fr 1fr}dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Example store: website changes to get more sales</h1>
+<p class="sub">Checked on a phone on [date], the way a visitor from an Instagram ad sees it.</p>
+<p><b>How to read it.</b> Each section has phone screens side by side. A red label is the store today. A green label is a brand that does that part well. Below each picture is what to change. These are directions; your design team decides the final look.</p>
+<p><b>Order of work.</b> Fix first this week (trust and claims, test orders). Then the product page, because every ad lands there. Then cart, collection page and homepage.</p>
+<p><b>Already good, keep it:</b> page loads in about 3 seconds, no pop-up over the first screen, calm brand colours.</p>
+
+<h2>Fix first: trust and claims</h2>
+<div class="scroll"><table>
+<tr><th>What the site says</th><th>Where</th><th>The problem</th><th>What to do</th></tr>
+<tr><td>"4.9 from 300 reviews"</td><td>Product page</td><td>Typed into the theme; the review app shows 0</td><td>Show the review app's real reviews and count</td></tr>
+<tr><td>1,299 on the product card</td><td>Homepage</td><td>The product page sells at 1,049</td><td>Show 1,049 everywhere</td></tr>
+<tr><td>"Approved by [regulator]"</td><td>Homepage ticker</td><td>The regulator licenses cosmetics; it does not approve them</td><td>Use the real licence wording</td></tr>
+</table></div>
+
+<h2>1. Product page: first screen</h2>
+<div class="shots">
+  <div class="shot"><div class="frame">screenshot</div><span class="tag today">Store today</span></div>
+  <div class="shot"><div class="frame">screenshot</div><span class="tag ref">Reference A</span></div>
+  <div class="shot"><div class="frame">screenshot</div><span class="tag ref">Reference B</span></div>
+</div>
+<dl>
+  <dt>Problem</dt><dd>No buy button on the first screen; nothing says who the cream is for.</dd>
+  <dt>Fix</dt><dd>Sticky "Add to cart, 1,049" bar from the first second. One line under the name: "For: fine lines, dull skin. Gentle on sensitive skin."</dd>
+  <dt>Reference</dt><dd>Reference A shows the price bar from the first second.</dd>
+</dl>
+
+<h2>Change list</h2>
+<div class="scroll"><table>
+<tr><th>#</th><th>Change</th><th>Section</th><th>Who</th><th>Effort</th><th>Priority</th><th>Status</th></tr>
+<tr><td>1</td><td>Place one prepaid and one COD test order; confirm both reach the store</td><td>Cart</td><td>Brand</td><td>15 min</td><td class="p1">P1</td><td>Not started</td></tr>
+<tr><td>2</td><td>Turn on the review app; remove typed reviews</td><td>Fix first</td><td>Developer</td><td>2 hours</td><td class="p1">P1</td><td>Not started</td></tr>
+<tr><td>3</td><td>Sticky add to cart from the first second</td><td>1</td><td>Developer</td><td>2 hours</td><td class="p1">P1</td><td>Not started</td></tr>
+<tr><td>4</td><td>Two typefaces, one button style across the site</td><td>One look</td><td>Designer</td><td>1 week</td><td>P2</td><td>Not started</td></tr>
+</table></div>
+<p><b>How we measure:</b> add-to-cart and checkout rates for the 7 days after each batch against the 7 days before, at the same ad spend.</p>
+
+<h2>Reference pages</h2>
+<ul><li>Reference A product page: price bar, offers box, star breakdown. Checked [date].</li><li>Reference B product page: facts table, before and after with a source line. Checked [date].</li></ul>
+<p class="note">Screenshots taken at 390 px wide on [date]. Sites change often.</p>
+</main>
+</body>
+</html>
