@@ -12,7 +12,7 @@ for n in "${names[@]}"; do
   [ -f "$src/SKILL.md" ] || { echo "skip $n (no SKILL.md)"; continue; }
   what=$(grep -E "^\| \[$n\]" "$ROOT/README.md" | awk -F'|' '{print $3}' | sed 's/^ *//; s/ *$//')
   mkdir -p "$dst"; [ -d "$dst/.git" ] || git -C "$dst" init -q -b main
-  rsync -a --delete --exclude .git --exclude __pycache__ --exclude '*.pyc' "$src/" "$dst/"
+  rsync -a --delete --exclude .git --exclude .readme.md --exclude __pycache__ --exclude '*.pyc' "$src/" "$dst/"
   cp "$ROOT/LICENSE" "$dst/LICENSE"
   cat > "$dst/README.md" <<MD
 # $n
@@ -29,6 +29,8 @@ git clone https://github.com/$OWNER/$n ~/.claude/skills/$n
 
 Start a new Claude Code session and the skill loads. To use it in one project only, clone it into that project's \`.claude/skills/\` folder.
 
+$( [ -f "$src/.readme.md" ] && cat "$src/.readme.md" )
+
 ## Inside
 
 - \`SKILL.md\`: the method and the rules, with the reason for each.
@@ -38,7 +40,7 @@ $( [ -d "$src/examples" ] && echo "- \`examples/\`: sample data to try the scrip
 
 ## Use with care
 
-Read the rules in SKILL.md before letting Claude apply anything to a live account, start with dry runs, and check every change it reports. Example numbers are labelled as examples. Nothing here promises a result.
+$( case "$n" in meta-*|d2c-meta-account-audit) echo "Read the rules in SKILL.md before letting Claude change a live ad account. Start with dry runs and check every change it reports.";; *) echo "Read the rules in SKILL.md and check what Claude produces before you use it.";; esac ) Example numbers are labelled as examples. Nothing here promises a result.
 
 ## Licence
 

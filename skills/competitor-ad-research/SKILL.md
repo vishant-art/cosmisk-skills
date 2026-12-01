@@ -19,7 +19,7 @@ The Meta Ad Library shows every active ad, its start date and its copy. It does 
 - The category or product, in the words shoppers use (for example "hair growth serum", "linen co-ord set").
 - A list of known competitor brands, if any, plus 3 to 5 search phrases.
 - The market you sell in, and the language your ads will run in.
-- Tools: a browser for the Ad Library, `yt-dlp` and `ffmpeg` installed, and a speech-to-text tool (Whisper or similar).
+- Tools: a browser for the Ad Library, `yt-dlp` and `ffmpeg` (macOS: `brew install yt-dlp ffmpeg`), and a speech-to-text tool such as Whisper (`pip install openai-whisper` inside a virtual environment; the first run downloads the model).
 
 ## The method
 
@@ -68,7 +68,7 @@ while read id; do
 done < ids.txt
 ```
 
-yt-dlp has a Facebook ads extractor. No login is needed for public ads and each download takes about a second.
+yt-dlp has a Facebook ads extractor, and in our runs public ads downloaded without a login. Facebook changes its pages often, so this can break: update yt-dlp first (`yt-dlp -U` or `brew upgrade yt-dlp`), and if a download still fails, record the ad on screen or watch it in the Library and note what it says. Download a few at a time, not hundreds.
 
 ### 5. Watch and transcribe before you cite anything
 
@@ -156,8 +156,8 @@ Account-level teardowns (what the brand runs overall) are more useful than a fra
 Research question: which ads do performance marketing agencies run to win D2C clients?
 
 1. Searched "agency ecommerce brands ROAS book a call" with country set to United States, and Indian agency names and keywords with country set to India. Active ads only.
-2. Ranked by days live. Top result in India: SocioNinja, two founder videos (1:30 and 1:17) live 349 days, hook "ATTN: Fashion & Lifestyle Brand Founders", offer a free training then a booked call, CTA "Send WhatsApp message". In the US: Disruptive Advertising carousels live 70 days, offer "$100 For 45 Minutes", destination a gift-card page on their own site.
-3. Patterns found, each with IDs: the offer is almost always a free diagnosis with a stated outcome ("where the spend is leaking, what to kill this week, and what to scale next"); the founder speaks; proof is one client's monthly revenue before and after; the ad picks its audience by revenue band ("Stuck Below ₹10L/Month?"); Indian ads go to WhatsApp, US ads to a booking page.
+2. Ranked by days live. Top result in India: an Indian agency (agency A) with two founder videos (1:30 and 1:17) live 349 days, hook "ATTN: Fashion & Lifestyle Brand Founders", offer a free training then a booked call, CTA "Send WhatsApp message". In the US: a US agency (agency B) running carousels live 70 days, offer "$100 For 45 Minutes", destination a gift-card page on their own site.
+3. Patterns found (in the real table each pattern lists its library IDs; agency names and IDs are left out of this public example): the offer is almost always a free diagnosis with a stated outcome ("where the spend is leaking, what to kill this week, and what to scale next"); the founder speaks; proof is one client's monthly revenue before and after; the ad picks its audience by revenue band ("Stuck Below ₹10L/Month?"); Indian ads go to WhatsApp, US ads to a booking page.
 4. Gap noted: in India, nobody was paying for the call or offering a performance guarantee, both of which US agencies were running.
 
 ## What good output looks like
