@@ -11,6 +11,10 @@ for n in "${names[@]}"; do
   src="$ROOT/skills/$n"; dst="$OUT/$n"
   [ -f "$src/SKILL.md" ] || { echo "skip $n (no SKILL.md)"; continue; }
   what=$(grep -E "^\| \[$n\]" "$ROOT/README.md" | awk -F'|' '{print $3}' | sed 's/^ *//; s/ *$//')
+  case "$n" in
+    meta-*|d2c-meta-account-audit) caution="Read the rules in SKILL.md before letting Claude change a live ad account. Start with dry runs and check every change it reports." ;;
+    *) caution="Read the rules in SKILL.md and check what Claude produces before you use it." ;;
+  esac
   mkdir -p "$dst"; [ -d "$dst/.git" ] || git -C "$dst" init -q -b main
   rsync -a --delete --exclude .git --exclude .readme.md --exclude __pycache__ --exclude '*.pyc' "$src/" "$dst/"
   cp "$ROOT/LICENSE" "$dst/LICENSE"
@@ -40,7 +44,7 @@ $( [ -d "$src/examples" ] && echo "- \`examples/\`: sample data to try the scrip
 
 ## Use with care
 
-$( case "$n" in meta-*|d2c-meta-account-audit) echo "Read the rules in SKILL.md before letting Claude change a live ad account. Start with dry runs and check every change it reports.";; *) echo "Read the rules in SKILL.md and check what Claude produces before you use it.";; esac ) Example numbers are labelled as examples. Nothing here promises a result.
+$caution Example numbers are labelled as examples. Nothing here promises a result.
 
 ## Licence
 
