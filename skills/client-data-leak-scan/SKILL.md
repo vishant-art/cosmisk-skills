@@ -54,12 +54,12 @@ python3 scripts/leak_scan.py docs/report.md --terms ~/private-terms.txt --json
 Output is one line per hit, then a PASS or FAIL line. Tokens and keys are masked in the output so the scan itself does not print them into your chat log.
 
 ```
-notes.md:2: [meta-ad-account-id] act_...
+notes.md:2: [meta-ad-account-id] act_000000000
 notes.md:4: [meta-access-token] EAABxx...(44 chars)
 FAIL: 2 hit(s) in 14 text file(s) (meta-access-token 1, meta-ad-account-id 1)
 ```
 
-Exit code 0 means clean, 1 means hits, 2 means a usage error. Use it as a pre-push hook:
+Exit code 0 means clean, 1 means hits, 2 means a usage error or a git check that could not run (for example `--git-diff` with a base that does not exist). A git check that fails never prints PASS. Use it as a pre-push hook:
 
 ```bash
 # .git/hooks/pre-push
@@ -80,6 +80,8 @@ Run `--list-rules` to see the exact patterns.
 | email | Any email address, except example.com and noreply addresses |
 | phone-intl, phone-india-mobile | Numbers with a country code, and 10-digit Indian mobiles |
 | home-path | Absolute home folder paths on macOS, Linux and Windows that name a real user |
+
+It skips `.git`, `node_modules`, `__pycache__` and virtualenv folders, files over 5 MB, and binary files. It does scan build output (`dist`, `build`, `.next`), because keys ship inside bundles. Skip a folder you have checked with `--ignore-path`.
 
 Switch a rule off with `--skip <rule>` only when you have read its hits and they are all safe.
 

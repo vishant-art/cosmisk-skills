@@ -18,14 +18,15 @@ import re
 import subprocess
 import sys
 
-SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv", "dist", "build", ".next"}
+# Build output (dist, build, .next) is scanned on purpose: keys ship inside bundles.
+SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv"}
 MAX_BYTES = 5 * 1024 * 1024  # skip files larger than 5 MB
 
 # name -> (regex, mask the match in output?)
 GENERIC = {
     "meta-ad-account-id": (r"\bact_\d{6,}\b", False),
     "long-numeric-id": (r"(?<![\d.,])\d{15,19}(?![\d.,])", False),
-    "shopify-admin-domain": (r"\b[a-z0-9][a-z0-9-]*\.myshop[i]fy\.com\b", False),
+    "shopify-admin-domain": (r"(?i)\b[a-z0-9][a-z0-9-]*\.myshop[i]fy\.com\b", False),
     "meta-access-token": (r"\bEAA[A-Za-z0-9]{30,}", True),
     "github-token": (r"\b(?:gh[opsur]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})", True),
     "openai-style-key": (r"\bsk-[A-Za-z0-9_-]{20,}", True),
@@ -36,7 +37,7 @@ GENERIC = {
     "private-key-block": (r"-----BEGIN [A-Z ]*PRIVATE KEY-----", True),
     "email": (r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b", False),
     "phone-intl": (r"(?<![\w+])\+\d{1,3}[\s-]?\(?\d{2,5}\)?[\s-]?\d{3,5}[\s-]?\d{3,5}(?!\w)", False),
-    "phone-india-mobile": (r"(?<![\w.,])[6-9]\d{9}(?![\w.,])", False),
+    "phone-india-mobile": (r"(?<![\w.,+])[6-9]\d{4}[\s-]?\d{5}(?![\w.,])", False),
     "home-path": (r"(?:/(?:Users|home)/(?!<|\$|\{|you\b|username\b|user\b|name\b|runner\b|me\b)[A-Za-z0-9._-]+|[A-Za-z]:\\\\?Users\\\\?(?!<|%)[A-Za-z0-9._-]+)", False),
 }
 
@@ -47,12 +48,13 @@ DEFAULT_ALLOW = [
     r"\bno-reply@",
     r"@users\.noreply\.github\.com",
     r"\bgit@github\.com",
+    r"@[1-4]x\.(?:png|jpe?g|webp|gif|svg|avif)$",  # retina image names like logo@2x.png
 ]
 
 
 def load_lines(path):
     out = []
-    with open(path, encoding="utf-8") as fh:
+    with open(path, encoding="utf-8-sig") as fh:  # -sig: a BOM must not hide the first term
         for raw in fh:
             line = raw.strip()
             if line and not line.startswith("#"):
@@ -122,8 +124,10 @@ def git_text(repo, args):
         res = subprocess.run(["git", "-C", repo] + args, capture_output=True, text=True, check=True)
         return res.stdout
     except (OSError, subprocess.CalledProcessError) as exc:
-        print("warning: git %s failed in %s: %s" % (" ".join(args), repo, exc), file=sys.stderr)
-        return ""
+        # Fail closed: a git check that did not run must not print PASS.
+        err = ((getattr(exc, "stderr", "") or str(exc)).strip().splitlines() or [""])[0]
+        print("error: git %s failed in %s: %s" % (" ".join(args), repo, err), file=sys.stderr)
+        sys.exit(2)
 
 
 def main():

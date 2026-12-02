@@ -5,7 +5,7 @@ description: A repeatable method to reposition a service business website (agenc
 
 # Agency positioning research
 
-Use this before rewriting a service business's homepage or offer. It turns "what should we say?" into a file of checked facts: what your own site proves today, what peers say and show, which of their claims hold up, what buyers say (via the `buyer-voice-mining` skill), and then the draft headlines and offer.
+Use this before rewriting a service business's homepage or offer. It turns "what should we say?" into a file of checked facts: what your own site proves today, what peers say and show, which of their claims hold up, what buyers say (via the [`buyer-voice-mining`](https://github.com/vishant-art/buyer-voice-mining) skill), and then the draft headlines and offer.
 
 ## When to use
 
@@ -64,7 +64,7 @@ Rules for this step:
 
 ### 3. Read their ads
 
-Use the `competitor-ad-research` skill to find each peer's active ads in the Meta Ad Library, ranked by days live, and to download and transcribe the videos before citing them.
+Use the [`competitor-ad-research`](https://github.com/vishant-art/competitor-ad-research) skill to find each peer's active ads in the Meta Ad Library, ranked by days live, and to download and transcribe the videos before citing them.
 
 Days live means the advertiser kept paying. It is a good sign, not proof that the ad wins clients.
 
@@ -120,11 +120,11 @@ Keep negative findings in your private notes. The point is to learn which proof 
 
 ### 6. Hear the buyer side
 
-Run the `buyer-voice-mining` skill on the category: why buyers hire, why they leave, how they want to pay, which numbers they trust. Positioning built only from peers copies the peers.
+Run the [`buyer-voice-mining`](https://github.com/vishant-art/buyer-voice-mining) skill on the category: why buyers hire, why they leave, how they want to pay, which numbers they trust. Positioning built only from peers copies the peers.
 
 ### 7. Draft headlines and an offer
 
-Write three to five headline options. Each must say plainly who it is for and what changes for them, with a number or a named thing where possible. Run the `plain-english-copy-gate` skill on every option.
+Write three to five headline options. Each must say plainly who it is for and what changes for them, with a number or a named thing where possible. Run the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill on every option.
 
 Example options (illustrative):
 - "Performance marketing agency for D2C brands in India"
@@ -168,6 +168,6 @@ Why: this research runs across several sessions and agents. Without the marker, 
 - 10-15 peer blocks with exact quotes, fetch dates and verdicts.
 - Ad and landing page notes with DOM facts and "Seen in screenshots" lines.
 - A claim-check table with ratings and sources.
-- A buyer summary from `buyer-voice-mining`.
+- A buyer summary from [`buyer-voice-mining`](https://github.com/vishant-art/buyer-voice-mining).
 - Three to five headline options that passed the copy gate, a draft offer with the fee model stated, and the guarantee (if any) tested against real client results.
 - An index file with decisions, open questions and any `RESUME FROM HERE` markers.

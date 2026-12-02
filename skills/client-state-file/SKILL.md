@@ -13,7 +13,7 @@ A one-page file per client that answers: what is ours to touch, what is live, wh
 - Ending a session, even a short one.
 - Onboarding a new client, or handing an account to a colleague or a fresh agent chat.
 
-It pairs with the `meta-ad-round` skill (whose last step writes to this file) and the `client-whatsapp-drafts` skill (which keeps its ask-list here).
+It pairs with the [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) skill (whose last step writes to this file) and the [`client-whatsapp-drafts`](https://github.com/vishant-art/client-whatsapp-drafts) skill (which keeps its ask-list here).
 
 ## The file set per client
 
@@ -88,7 +88,7 @@ It checks:
 - no dated session blocks piling up (more than three `## <date>` headings suggests appending instead of overwriting);
 - nothing that looks like a secret or a private id (access tokens, long numeric ids, ad account ids, store admin domains, email addresses). Secrets belong in env vars; ids belong in the change log or a private config, never in a file that may be shared.
 
-Exit code 1 means fix something. Try it on `examples/sample-STATE.md`.
+Exit code 1 means fix something. Try it on `examples/sample-STATE.md` with `--today 2026-01-16`; the sample is dated 15 Jan 2026, so without `--today` it is reported as STALE.
 
 ## Common traps
 

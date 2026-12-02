@@ -7,7 +7,7 @@ description: Onboard a new marketing client with a 6-month roadmap they can read
 
 Two things decide whether a new client relationship starts well: the client knows exactly what happens each month and what they must do, and the agency remembers everything the client says. This skill produces both on the day the client signs.
 
-The month table here comes from content-led lead generation for personal brands, coaches and consultants (organic content first, then a funnel, then paid ads). For a product brand selling online, keep the structure (phases, month table, month 1 by day, targets, per-client sheet, client memory) and replace the month rows with your D2C plan; `d2c-launch-plan` covers that side.
+The month table here comes from content-led lead generation for personal brands, coaches and consultants (organic content first, then a funnel, then paid ads). For a product brand selling online, keep the structure (phases, month table, month 1 by day, targets, per-client sheet, client memory) and replace the month rows with your D2C plan; [`d2c-launch-plan`](https://github.com/vishant-art/d2c-launch-plan) covers that side.
 
 ## When to use
 

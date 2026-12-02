@@ -13,7 +13,8 @@ CSV columns (header row required):
 Prints a theme table sorted by distinct people, then warnings:
 duplicates, unverified rows, vendor rows, missing sources, long quotes
 (over --max-words, worth paraphrasing before you publish them).
-Unverified rows are not counted. Exit code 1 if any buyer row is unverified or has no source.
+Unverified and empty rows are not counted. Exit code 1 if any buyer row is unverified,
+empty or has no source.
 """
 import argparse
 import csv
@@ -56,16 +57,21 @@ def main():
         side = r["side"].strip().lower()
         if side == "vendor":
             vendors += 1
+            warnings.append(f"VENDOR: {rid} ({r['person'].strip()}) is seller-side; listed, not counted.")
+            continue
+        if not r["quote"].strip():
+            warnings.append(f"EMPTY: {rid} has no quote text; not counted.")
+            hard_fail = True
+            continue
+        if r["verified"].strip().lower() != "y":
+            warnings.append(f"UNVERIFIED: {rid} was not read word for word on the live page; not counted. Re-read or drop.")
+            hard_fail = True
             continue
         key = norm(r["quote"])
         if key in seen:
             warnings.append(f"DUPLICATE: {rid} repeats {seen[key]}; counted once.")
             continue
         seen[key] = rid
-        if r["verified"].strip().lower() != "y":
-            warnings.append(f"UNVERIFIED: {rid} was not read word for word on the live page; not counted. Re-read or drop.")
-            hard_fail = True
-            continue
         buyers += 1
         people.add(r["person"].strip())
         countries[r["country"].strip() or "unknown"].add(r["person"].strip())
@@ -75,7 +81,7 @@ def main():
         words = len(r["quote"].split())
         if words > a.max_words:
             warnings.append(f"LONG: {rid} is {words} words. Paraphrase or trim before publishing.")
-        for t in [t.strip().lower() for t in r["themes"].split(";") if t.strip()]:
+        for t in dict.fromkeys(t.strip().lower() for t in r["themes"].split(";") if t.strip()):
             theme_quotes[t].append(rid)
             theme_people[t].add(r["person"].strip())
 

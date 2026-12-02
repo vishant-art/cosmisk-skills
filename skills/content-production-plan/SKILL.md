@@ -5,9 +5,9 @@ description: Plan how a few creator shoots become many finished video ads. Count
 
 # Content production plan
 
-The idea: you stop writing one script per ad. You design what gets captured and how it recombines. A handful of shoots, planned this way, yields three to seven times as many finished ads, because hooks, lines and b-roll are shot as separate pieces that editors reassemble.
+The idea: you stop writing one script per ad. You design what gets captured and how it recombines. A handful of shoots, planned this way, yields several times as many finished ads (the worked example below gets 28 from 4 shoots), because hooks, lines and b-roll are shot as separate pieces that editors reassemble.
 
-This skill covers production. For what to test and why, run `creative-test-plan` first. For writing a single concept in depth, use `creative-concept-brief`. For editing a talking-head take, use `talking-head-ad-edit`.
+This skill covers production. For what to test and why, run [`creative-test-plan`](https://github.com/vishant-art/creative-test-plan) first. For writing a single concept in depth, use [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief). For editing a talking-head take, use [`talking-head-ad-edit`](https://github.com/vishant-art/talking-head-ad-edit).
 
 ## When to use
 
@@ -20,7 +20,7 @@ This skill covers production. For what to test and why, run `creative-test-plan`
 
 - The single message the brand wants every ad to carry, and the one proof moment that shows it.
 - Personas, ideally the brand's own persona list, with which products each persona buys.
-- A concept bank (from a strategist, past work, or `creative-test-plan`).
+- A concept bank (from a strategist, past work, or [`creative-test-plan`](https://github.com/vishant-art/creative-test-plan)).
 - Creator budget per video, product cost, and whether the brand gives product credit.
 - The deadline, and any fixed date the ads must run before (a festival, a sale).
 - The brand's claims rules: what they can and cannot say, competitor rules, spelling of the brand name.

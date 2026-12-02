@@ -7,7 +7,7 @@
  * elements, forms and their fields, WhatsApp links, and lines with numbers in them.
  * Optionally saves first-screen and full-page screenshots.
  *
- * Needs puppeteer:  npm install puppeteer
+ * Needs puppeteer:  npm install puppeteer  (run it in the folder you run this script from)
  *
  * Usage:
  *   node page_facts.cjs <url> [--out facts.json] [--shots <dir>] [--name <slug>]
@@ -57,7 +57,8 @@ function collect() {
   const ctas = [...document.querySelectorAll('a,button,input[type=submit]')]
     .filter(visible)
     .map((el) => ({ text: txt(el).slice(0, 80), y: y(el), href: el.getAttribute('href') || '' }))
-    .filter((c) => c.text && c.text.length <= 60 && ctaWords.test(c.text));
+    .filter((c) => c.text && c.text.length <= 60 && ctaWords.test(c.text))
+    .sort((p, q) => p.y - q.y);
 
   const fixed = [...document.querySelectorAll('body *')]
     .filter((el) => { const p = getComputedStyle(el).position; return (p === 'fixed' || p === 'sticky') && visible(el); })
@@ -104,8 +105,9 @@ function collect() {
     process.exit(a.url || a.help ? 0 : 1);
   }
   let puppeteer;
-  try { puppeteer = require('puppeteer'); } catch (e) {
-    console.error('puppeteer not found. Run: npm install puppeteer'); process.exit(2);
+  // Look next to this script first, then in the folder you run it from.
+  try { puppeteer = require(require.resolve('puppeteer', { paths: [__dirname, process.cwd()] })); } catch (e) {
+    console.error('puppeteer not found. Run: npm install puppeteer  (in the folder you run this from)'); process.exit(2);
   }
   const name = a.name || new URL(a.url).hostname.replace(/^www\./, '').replace(/[^a-z0-9]+/gi, '-');
   if (a.shots) fs.mkdirSync(a.shots, { recursive: true });

@@ -34,7 +34,14 @@ def main():
     ap.add_argument("--bill-every", type=int, default=3, help="billing period in months (3 = quarterly)")
     a = ap.parse_args()
 
-    d0 = date.fromisoformat(a.onboard)
+    try:
+        d0 = date.fromisoformat(a.onboard)
+    except ValueError:
+        ap.error("--onboard must be a date like 2026-11-03")
+    if a.months < 1 or a.bill_every < 1:
+        ap.error("--months and --bill-every must be 1 or more")
+    if min(a.samples_days, a.feedback_days, a.batch_days, a.shoot_gap, a.edit_days) < 0:
+        ap.error("day gaps cannot be negative")
     samples = d0 + timedelta(days=a.samples_days)
     feedback = samples + timedelta(days=a.feedback_days)
     approved = feedback + timedelta(days=a.batch_days)
@@ -60,7 +67,9 @@ def main():
     print(f"\nBilling (every {a.bill_every} months from the shoot day)")
     i = 0
     while i < a.months:
-        print(f"  Invoice for months {i + 1}-{min(i + a.bill_every, a.months)}: {fmt(add_months(shoot, i))}")
+        last = min(i + a.bill_every, a.months)
+        span = f"months {i + 1}-{last}" if last > i + 1 else f"month {i + 1}"
+        print(f"  Invoice for {span}: {fmt(add_months(shoot, i))}")
         i += a.bill_every
 
 

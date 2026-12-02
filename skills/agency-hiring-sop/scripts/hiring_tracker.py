@@ -15,6 +15,7 @@ more than --reply-days days. Standard library only.
 """
 import argparse
 import csv
+import sys
 from datetime import date
 
 
@@ -46,8 +47,21 @@ def main():
 
     counts = {}
     flags_total = 0
+    if not rows:
+        sys.exit("No candidate rows in the tracker.")
     print(f"{'id':<6}{'stage':<11}{'screen':>7}{'call':>6}{'task':>6}  next step / flags")
     for r in rows:
+        try:
+            line = check_row(r, a, today, counts)
+        except ValueError as e:
+            sys.exit(f"Row {r.get('id') or '?'}: {e}. Scores look like 4/3/5; dates like 2026-11-20.")
+        flags_total += line[1]
+        print(line[0])
+
+    print("\npipeline: " + ", ".join(f"{k} {v}" for k, v in counts.items()) + f"; flags {flags_total}")
+
+
+def check_row(r, a, today, counts):
         stage = r.get("stage", "").lower()
         counts[stage] = counts.get(stage, 0) + 1
         sc, ca, ta = scores(r.get("screen")), scores(r.get("call")), scores(r.get("task"))
@@ -81,15 +95,11 @@ def main():
         lc = r.get("last_contact") or r.get("applied")
         if lc and (today - date.fromisoformat(lc)).days > a.reply_days and "pass" not in step:
             flags.append(f"no contact for {(today - date.fromisoformat(lc)).days}d (rule: {a.reply_days})")
-        flags_total += len(flags)
-
-        f = lambda x: f"{x:.1f}" if x is not None else "-"
-        line = f"{r['id']:<6}{stage:<11}{f(sa):>7}{f(cav):>6}{f(tav):>6}  {step}"
+        f = lambda x: f"{x:.2f}" if x is not None else "-"
+        line = f"{r.get('id', ''):<6}{stage:<11}{f(sa):>7}{f(cav):>6}{f(tav):>6}  {step}"
         if flags:
             line += "  [FLAG: " + "; ".join(flags) + "]"
-        print(line)
-
-    print("\npipeline: " + ", ".join(f"{k} {v}" for k, v in counts.items()) + f"; flags {flags_total}")
+        return line, len(flags)
 
 
 if __name__ == "__main__":

@@ -13,7 +13,7 @@ Before building anything new in a Meta account, write four answers down. If a pr
 - A short sale (Black Friday, a festival, an end-of-season sale) and the team wants to "push spend".
 - A senior person suggests a structure. Treat it as a direction to check before anything is built. Change the plan when the reasoning says so. Criticism alone is no reason to change it.
 
-For daily budget moves on existing ad sets, use `meta-ad-round` instead.
+For daily budget moves on existing ad sets, use [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) instead.
 
 ## Inputs you need
 
@@ -36,7 +36,7 @@ Weak: "We should try ASC."
 
 Spend per day, cost per purchase, purchases, and ratio. Base each on an existing ad set that is closest to it.
 
-Example: "Expect 40,000-60,000 a day at cost per purchase 1,500-1,800, so 25-35 purchases a day."
+Example: "Expect 40,000-60,000 a day at cost per purchase 1,500-1,800, so about 22-40 purchases a day (40,000 / 1,800 to 60,000 / 1,500)."
 
 ### 3. If it goes wrong, what exactly happens next?
 

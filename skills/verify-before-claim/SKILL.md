@@ -14,7 +14,7 @@ An agent's report is only as good as its weakest sentence. A single wrong "done"
 - Before building on something you reused: an id, a product set, an audience, a landing page, a file someone else made.
 - When someone asks "have you checked?" or "are you sure?". Answer from evidence, not from what you meant to do.
 
-Pair it with the `plain-english-copy-gate` skill for the wording and the `meta-ad-round` skill for ad decisions.
+Pair it with the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill for the wording and the [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) skill for ad decisions.
 
 ## Inputs you need
 

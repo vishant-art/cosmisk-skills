@@ -17,7 +17,7 @@ These are the rules that cause a reshoot if they are missed.
 1. **Send us your hook pick before the shoot day.** Pick one from the list below, we confirm, then you shoot.
 2. **The demo is one unbroken take.** No cuts, no pause. If it goes wrong, start again.
 3. **No filters, no beauty mode, no smoothing.** Turn it off in the camera, not in the edit.
-4. **Never say the brand name out loud.** It goes on screen only. Say "this".
+4. **Never say the brand name out loud.** It goes on screen only. Say "this". [Keep this rule only if the ads may run on other accounts or in other markets.]
 5. **Good light on your face.** Face a window. Never overhead light alone.
 6. **Send the raw files with your edit.** Everything, including takes you think are bad.
 

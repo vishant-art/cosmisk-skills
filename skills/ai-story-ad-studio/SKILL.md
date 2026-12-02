@@ -27,7 +27,7 @@ The goal is an animated story ad that explains the problem and how the product w
 2. **Find a proven reference.** Choose one of these:
    - A competitor ad running 30 or more days with several variants in Meta Ad Library. Long-running ads with variants are ads the advertiser keeps paying for.
    - A winning **structure** from another category, adapted. Borrow the frame of the ad, not the ad itself.
-   See `competitor-ad-research` for how to find and log these.
+   See [`competitor-ad-research`](https://github.com/vishant-art/competitor-ad-research) for how to find and log these.
 3. **Break the reference down.** Download it, transcribe it, and pull frames every 2-5 seconds. Write down its beats in seconds, who speaks, the visual metaphor, how the product appears, and the call to action.
 4. **Pick one angle** for this ad: one problem, one villain, one mechanism. Do not stack three problems into a 30-second ad unless the reference does it, and then only in 45 seconds or more.
 
@@ -49,7 +49,7 @@ Rules:
 - **Ingredient names** stay in English, exactly as printed on the pack.
 - **Length:** 30-45 seconds for most ads. One spoken line is about 2-4 seconds.
 - **Hooks:** write 3 to 5 alternative hooks on the same body for testing.
-- **Spoken flow:** lines must sound like characters talking, not slide bullets. Run the script through `plain-english-copy-gate`.
+- **Spoken flow:** lines must sound like characters talking, not slide bullets. Run the script through [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate).
 
 A prompt that works once you have the brief and the reference transcript:
 
@@ -114,7 +114,7 @@ The budget method:
 
 Example: a 35-second ad with 9 clips, two takes each on a model costing about 6 credits a clip, is about 110 credits for video. Stills and sheets add more if your image model is not free on your plan.
 
-Higgsfield's Marketing Studio (avatar plus product plus a short prompt, 9:16, up to 15 seconds) is fast for realistic AI UGC variants. It does not suit animated story ads.
+Higgsfield's Marketing Studio (avatar plus product plus a short prompt, 9:16, up to 15 seconds when we used it in November 2026) is fast for realistic AI UGC variants. It does not suit animated story ads.
 
 ## Step 7. Video prompt anatomy
 
@@ -150,7 +150,7 @@ LANGUAGE: all dialogue is in Hinglish (Hindi with English words) with a natural 
 1. Lay clips in storyboard order. Cut the slow first 0.5-1 second of each clip and every dead gap.
 2. Build each scene from the best parts of several takes.
 3. Captions inside Meta's safe zones, Hinglish in Roman script. A name card when each ingredient hero first appears.
-4. Real sound effects on every action (whoosh, zap, scrub, pop) and a low licensed music bed ducked under the voice. See `talking-head-ad-edit` for mixing levels.
+4. Real sound effects on every action (whoosh, zap, scrub, pop) and a low licensed music bed ducked under the voice. See [`talking-head-ad-edit`](https://github.com/vishant-art/talking-head-ad-edit) for mixing levels.
 5. Real pack overlay on any label shot.
 6. End card: real pack shot, the offer, "Shop now", and a disclaimer if needed. 2-3 seconds.
 7. Export 1080x1920. Upscale 720p clips.

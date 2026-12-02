@@ -13,7 +13,7 @@ A launch plan for a brand that has more products than budget. The main job of th
 - An existing brand launching a new collection or category.
 - Restarting an account that has been paused for weeks.
 
-For the daily optimisation after launch, use the `meta-ad-round` skill. Before adding any campaign later, run `meta-campaign-proposal-check`. For ad-level settings (AI creative features, partnership ads), see `meta-ad-hygiene`. For the creative concepts, see `creative-concept-brief` and `ad-format-library`.
+For the daily optimisation after launch, use the [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) skill. Before adding any campaign later, run [`meta-campaign-proposal-check`](https://github.com/vishant-art/meta-campaign-proposal-check). For ad-level settings (AI creative features, partnership ads), see [`meta-ad-hygiene`](https://github.com/vishant-art/meta-ad-hygiene). For the creative concepts, see [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief) and [`ad-format-library`](https://github.com/vishant-art/ad-format-library).
 
 ## Inputs you need
 
@@ -91,15 +91,15 @@ Launch with at least 3-4 videos for the lead collection, plus a catalogue ad onc
 3. A "complete the look" or get-ready-with-me video (lifts bundle orders).
 4. An offer reveal.
 
-Do not launch on statics alone unless the account's own history shows statics selling. If time is short, a motion slideshow of product photos with text and a beat still beats a bare static. Statics can join as a second wave (see `static-ad-studio`).
+Do not launch on statics alone unless the account's own history shows statics selling. If time is short, a motion slideshow of product photos with text and a beat still beats a bare static. Statics can join as a second wave (see [`static-ad-studio`](https://github.com/vishant-art/static-ad-studio)).
 
-Copy angles come from the product's real story and the occasion. Every line goes through `plain-english-copy-gate`.
+Copy angles come from the product's real story and the occasion. Every line goes through [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate).
 
 ### 7. Set up the account: two campaigns, names, one UTM
 
 Two permanent campaigns: **TEST** (every new ad starts here) and **SCALE** (only ads that beat the graduation bar). Names carry format, angle and concept so 100+ ads stay searchable, and one UTM string goes on every ad so store reports match Ads Manager. Details and examples: `references/naming-and-utm.md`.
 
-Before publishing, turn off the Advantage+ AI creative features on every ad (see `meta-ad-hygiene`).
+Before publishing, turn off the Advantage+ AI creative features on every ad (see [`meta-ad-hygiene`](https://github.com/vishant-art/meta-ad-hygiene)).
 
 ### 8. Set the decision rules
 
@@ -111,7 +111,7 @@ Write these into the plan so nobody improvises in week one:
 - **Raise a winner about 20%** only when its 3-day and 7-day ratio are both above target, it spent its full budget yesterday, and it has 8+ orders in 3 days.
 - **Do not touch an ad set in its first days of learning** unless it is clearly broken (wrong link, sold-out product, wrong offer).
 
-These are starting rules. After launch, decide each move on the trend, as described in `meta-ad-round`.
+These are starting rules. After launch, decide each move on the trend, as described in [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round).
 
 ### 9. Write launch week day by day
 
@@ -150,7 +150,7 @@ Track: store sales / ad spend, cost per order against order value, click-through
 
 ### 13. Add a competitor section, checked
 
-Look up each competitor in the Meta Ad Library on the day you write the plan. For each: number of active ads (scroll to the end before counting, or say "at least N loaded"), main call to action, the offer running now, and the position they hold (price-led, everyday, premium, heritage). End with what this means for the brand: which lane is crowded, which is open, and which trust signals are standard. Use `competitor-ad-research` for the method. Date the section; it goes stale in weeks.
+Look up each competitor in the Meta Ad Library on the day you write the plan. For each: number of active ads (scroll to the end before counting, or say "at least N loaded"), main call to action, the offer running now, and the position they hold (price-led, everyday, premium, heritage). End with what this means for the brand: which lane is crowded, which is open, and which trust signals are standard. Use [`competitor-ad-research`](https://github.com/vishant-art/competitor-ad-research) for the method. Date the section; it goes stale in weeks.
 
 ## Common traps
 
@@ -168,7 +168,7 @@ Brand: handmade jewellery, two new collections (60 and 20 products), budget Rs 9
 
 - Core call: the 20-product collection leads (national appeal, higher order value). The 60-product collection launches organically with a Rs 300/day test.
 - Heroes: anchor at Rs 8,000, workhorse at Rs 4,500, two entry pieces at Rs 900-1,400, one novelty piece at Rs 1,200.
-- Launch maths at an assumed 55% margin, Rs 3,200 order value, Rs 250 other costs: break-even ratio 2.12, target 2.75, Rs 3,000 a day, about 7.8 orders in 3 days. That is under one ad set's worth, so one broad ad set, judged on 7 days.
+- Launch maths at an assumed 55% margin, Rs 3,200 order value, Rs 250 other costs: break-even ratio 2.12, target 2.75, Rs 3,000 a day, about 7.7 orders in 3 days. That is under one ad set's worth, so one broad ad set, judged on 7 days.
 - Offer: "first drop" framing, free matching earrings above Rs 4,500, free shipping, cash on delivery. No discount until COGS arrives.
 - Structure: `BR_TEST_Sales_Cold` with `BR_Broad_Purchase` and 4 videos; `BR_SCALE_Sales_Cold` empty.
 - Competitors: four affordable brands running 10-40 ads each, all discount-led; one heritage brand, aimed at buyers abroad. The open lane is premium heritage at home, if the product pages match the competitors on returns, warranty and cash on delivery.

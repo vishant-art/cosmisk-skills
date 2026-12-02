@@ -13,7 +13,7 @@ A target like "1 crore a month" is a promise about stock, money, ads and margin 
 - Quarterly planning for a brand you run ads for.
 - A new brand with a messy account, before any forecast (use the "audit first" variant below).
 
-Pair with: `offer-break-even-per-order` for the break-even ratio, `creator-program-builder` for creator volume, `d2c-site-cro-plan` when the site is the leak, `meta-ad-round` for the daily running, `shopify-sales-and-stock` for the sales and stock pulls.
+Pair with: [`offer-break-even-per-order`](https://github.com/vishant-art/offer-break-even-per-order) for the break-even ratio, [`creator-program-builder`](https://github.com/vishant-art/creator-program-builder) for creator volume, [`d2c-site-cro-plan`](https://github.com/vishant-art/d2c-site-cro-plan) when the site is the leak, [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) for the daily running, [`shopify-sales-and-stock`](https://github.com/vishant-art/shopify-sales-and-stock) for the sales and stock pulls.
 
 ## Inputs you need
 
@@ -59,7 +59,7 @@ Short blocks, each with its own numbers:
 - **C. Reduce concentration.** Test each second product at a small daily budget for 5 days as stock lands; scale the one that clears break-even. Give a share-of-sales goal.
 - **D. Budget split at target spend.** Proven winners, creator ads, new ad tests, retargeting, second products, as % and per day. State the raise rule: for example +20% at a time while the 3-day and 7-day store ratio stay above the target ratio.
 - **E. New ads every week.** By type, with counts that add up to step 2's number.
-- **F. Creators.** How many per month and why (see `creator-program-builder`), plus a competitor scan of creator-ad share if you have one.
+- **F. Creators.** How many per month and why (see [`creator-program-builder`](https://github.com/vishant-art/creator-program-builder)), plus a competitor scan of creator-ad share if you have one.
 
 ### 6. Gates and stop rules
 

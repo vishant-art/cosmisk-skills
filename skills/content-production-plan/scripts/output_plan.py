@@ -59,8 +59,9 @@ def plan(a):
     if total:
         print(f"  Creator cost per output: {lo / total:,.0f}-{hi / total:,.0f}")
     if a.product_cost:
-        print(f"  Product cost (no brand credit): {a.product_cost:,.0f}; "
-              f"all-in per output {(lo + a.product_cost) / total:,.0f}-{(hi + a.product_cost) / total:,.0f}")
+        per = (f"; all-in per output {(lo + a.product_cost) / total:,.0f}-{(hi + a.product_cost) / total:,.0f}"
+               if total else "")
+        print(f"  Product cost (no brand credit): {a.product_cost:,.0f}{per}")
     else:
         print("  Product cost: 0 (brand credit assumed; confirm in the alignment checklist)")
 
@@ -83,6 +84,9 @@ def plan(a):
 def check_map(path):
     with open(path, newline="", encoding="utf-8") as f:
         rows = [{k.strip(): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
+    if not rows:
+        print("no rows: the map needs a header and one row per finished output")
+        sys.exit(1)
     problems = []
     groups = defaultdict(list)
     for r in rows:
@@ -117,7 +121,7 @@ def main():
     sub = ap.add_subparsers(dest="mode", required=True)
     p = sub.add_parser("plan", help="output count, cost per output, schedule")
     p.add_argument("--creators", type=int, required=True)
-    p.add_argument("--videos-per-creator", type=int, default=2, help="1 or 2 scripts per creator")
+    p.add_argument("--videos-per-creator", type=int, default=2, choices=[1, 2], help="1 or 2 scripts per creator")
     p.add_argument("--hooks-a", type=int, default=3)
     p.add_argument("--hooks-b", type=int, default=2)
     p.add_argument("--formats", type=int, default=0, help="in-house format ads")

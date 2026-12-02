@@ -2,13 +2,13 @@
 
 A format is a production style: how the ad is made and how it looks. It is separate from the angle (what the ad says: price, proof, problem). The same angle can be shot in many formats.
 
-How to read the "Example" column: these are the examples named in public write-ups and trend reports when the catalogue was compiled (2025-2026). They were **not** all watched. Rows marked `unverified` had no named example. Before you brief a format, find and watch one live reference yourself (see SKILL.md, step 4). The short list of references that were watched frame by frame is at the end of this file.
+How to read the "Example" column: these are the examples named in public write-ups and trend reports when the catalogue was compiled (2025-2026). They were **not** watched, and the brand and campaign names in that column were taken from the articles without being checked, so some may be misnamed or no longer findable. Rows marked `unverified` had no named example. View counts, cost savings and lift percentages quoted by those articles have been left out because they could not be checked. Before you brief a format, find and watch one live reference yourself (see SKILL.md, step 4). The short list of references that were watched frame by frame is at the end of this file.
 
-Columns: Format | What it is | Example named in research | Best for
+Columns: Format | What it is | Example named in articles (not watched) | Best for
 
 ## 1. Animation and motion design (26)
 
-| Format | What it is | Example named in research | Best for |
+| Format | What it is | Example named in articles (not watched) | Best for |
 |---|---|---|---|
 | **Clay Motion** | Stop-motion clay characters/props, visible fingerprint texture | AI clay ads trending for supplements (HeyOz breakdown) | Wellness, beauty — disarms ad skepticism |
 | **Stop-Motion** | Physical objects shot frame-by-frame, handcrafted movement | Mejuri "Get Lucky" charm stop-motion | Jewelry, food, tactile/artisanal |
@@ -25,32 +25,32 @@ Columns: Format | What it is | Example named in research | Best for
 | **Glitch FX** | Digital distortion, datamosh, screen-malfunction | Coinbase glitch open | Crypto, tech disruptors, edgy launches |
 | **Particle FX** | Particle swarms form/dissolve shapes & logos | Coinbase particle sim | Tech reveals, logo stings, "magic" |
 | **Data-Viz Animation** | Animated charts/dashboards, flowing data | B2B software data-flow ads | Fintech, analytics, ROI proof |
-| **Character / Mascot Animation** | Recurring animated brand character | Duolingo "Duo" (W+K + Le Cube) | App/brand personality, retention |
+| **Character / Mascot Animation** | Recurring animated brand character | Duolingo "Duo" | App/brand personality, retention |
 | **Rotoscope** | Hand-traced over live-action, stylized-real | Agency rotoscope revival | Music, fashion, "human but artful" |
 | **Cutout Animation** | Flat jointed puppet pieces in 2D | Playful cutout brand style | Kids, playful DTC, budget explainers |
 | **Claymorphism** | Soft 3D blob shapes, pastel, clay-like UI | Clay-render illustration trend | Apps, friendly fintech, soft brands |
 | **Low-Poly 3D** | Faceted geometric 3D characters/worlds | Low-poly mascot models | Gaming, tech, stylized worlds |
 | **Hand-Drawn Doodle** | Sketchy imperfect line doodles, whimsical | Hand-drawn agencies rising 2025 | Creative/education, quirky founder DTC |
 | **Seamless-Loop** | Scene flows to next, no cuts / infinite loop | Oreo seamless 2D transition | Feature demos, feed loops |
-| **FOOH / CGI Fake-OOH** | Hyperreal CGI objects in real cityscapes | Maybelline mascara train; Jacquemus Bambino cars (49M views) | Beauty, fashion, viral launches |
+| **FOOH / CGI Fake-OOH** | Hyperreal CGI objects in real cityscapes | Maybelline mascara train; Jacquemus Bambino cars | Beauty, fashion, viral launches |
 | **Painterly / Hybrid 2D-3D** | 3D depth with painted 2D texture over it | Painterly 3D 2025-26 trend | Premium storytelling, gaming, art films |
 | **Stop-Motion-Inspired CGI** | CGI faked to look handmade stop-motion | Garage Farm 2026 trend | Food, craft/heritage feel at CGI scale |
 | **Expressive 3D Mascot** | Squash-and-stretch 3D character, big personality | Buck-style expressive mascots | App brands, fintech, family products |
 
 ## 2. Live action and cinematic (27)
 
-| Format | What it is | Example named in research | Best for |
+| Format | What it is | Example named in articles (not watched) | Best for |
 |---|---|---|---|
 | **Magic Seamless-Edit (Zach King style)** | Illusion cuts; objects transform/teleport across invisible transitions | Zach King; Amazon Fire HD 8 holiday | Product reveals, "wow" scroll-stoppers |
 | **The Oner (single take)** | Whole ad in one unbroken shot | John Lewis x Saatchi centennial film | Brand films, emotional, luxury |
 | **Slow-Motion Macro** | Ultra-slow extreme close-up, heightened detail | Hublot watch films | Food/beverage, watches, cosmetics |
-| **ASMR Ad** | Sound-forward spots (crunch/pour/tap) for tingles | Michelob Ultra SB; IKEA dorm ASMR | CPG, food/drink, sound-on Reels |
+| **ASMR Ad** | Sound-forward spots (crunch/pour/tap) for tingles | Michelob Ultra Super Bowl ASMR spot; IKEA dorm ASMR | CPG, food/drink, sound-on Reels |
 | **Cinematic Product-Hero** | Hollywood lighting/motion, product as movie star | Apple iPhone 17 Pro "industrial process" | Tech, electronics, premium hardware |
 | **Shot-on-Phone Cinematic** | Full cinematic film shot on a smartphone | Jacquemus x Apple iPhone 16 Pro Max film | Fashion, phones, aspirational lifestyle |
 | **Mockumentary** | Fake-documentary deadpan interviews | TikTok "fake-real" mockumentary trend | B2B, quirky DTC, comedy |
 | **Satire / Corporate Parody** | Mimics sincere corporate PR to skewer clichés | Liquid Death "plastic bottles" parody | Challenger brands, beverages |
 | **Comedy Sketch (character-driven)** | Recurring archetype in a scripted bit | Colormatics x Druski sketch | Broad awareness, rewatch value |
-| **Absurdist / Surreal** | Dream-logic visuals defying narrative | Nutter Butter TikTok (~250M views) | Gen-Z, snacks, culture-hacking |
+| **Absurdist / Surreal** | Dream-logic visuals defying narrative | Nutter Butter TikTok | Gen-Z, snacks, culture-hacking |
 | **Retro VHS / Camcorder** | Analog grain, timecode, "found not made" | Gap x Palace VHS skater footage | Fashion, streetwear, nostalgia |
 | **Found Footage** | Staged as discovered real recordings | Gap x Palace "found not made" | Streetwear, authenticity DTC |
 | **First-Person POV / GoPro** | From-the-eyes of the user/athlete | GoPro POV lifestyle content | Sports, action, app demos |
@@ -63,15 +63,15 @@ Columns: Format | What it is | Example named in research | Best for
 | **Bullet-Time** | Frozen moment, camera arcs around subject | Bullet-time camera presets in AI video tools | Sneakers, drinks, dramatic hero |
 | **Tilt-Shift Miniature** | Selective focus makes real scenes look like models | `unverified` (established technique) | Cities/events, playful CPG, toys |
 | **Film-Noir Cinematic** | High-contrast shadow, moody, mystery tone | `unverified` (Camerimage 2025 showcase) | Fragrance, spirits, luxury, autos |
-| **Loopable Seamless Clip** | End feeds the start — "stops the scroll twice" | 2025 Meta loop-playbook trend | Reels, apps, hypnotic loops |
-| **Vertical Cinematic (9:16 film)** | Full cinematic production framed for mobile | Apple "A Critter Carol" vertical spots | All Meta placements (2026 default) |
+| **Loopable Seamless Clip** | The end cuts back into the start so the loop is hard to spot | Loop-edit trend named in 2025 articles | Reels, apps, hypnotic loops |
+| **Vertical Cinematic (9:16 film)** | Full cinematic production framed for mobile | Apple "A Critter Carol" vertical spots | Reels and Stories placements |
 | **Day-in-the-Life Cinematic** | Elevated film-graded slice of a real routine | Docu-style customer-journey trend | DTC lifestyle, wellness, apps |
 | **Freeze-Frame Narration** | Action pauses on a frame while VO/text explains | `unverified` (common Reels device) | Explainers, "how it works" |
-| **Silent-Film / Sound-Off Design** | Visual-only, built to work with sound off | Meta best-practice (top ads sound-off-safe) | Feed autoplay, broad reach |
+| **Silent-Film / Sound-Off Design** | Visual-only, built to work with sound off | Meta's own advice to design video for sound off | Feed autoplay, broad reach |
 
 ## 3. UGC and creator-native (26)
 
-| Format | What it is | Example named in research | Best for |
+| Format | What it is | Example named in articles (not watched) | Best for |
 |---|---|---|---|
 | **Green-Screen React** | Creator reacts to a pinned tweet/article/screenshot | Ridge, Magic Spoon-style DTC | Problem-aware DTC, curiosity hooks |
 | **Street Interview / Vox Pop** | Ambush strangers with a product question | Shoezone TikTok Shop; vox-pop agencies | Regulated verticals, CPG, beverage |
@@ -98,19 +98,19 @@ Columns: Format | What it is | Example named in research | Best for
 | **Talking-Head + B-Roll** | Creator VO over cutaway product footage | Stackmatix Meta examples | Feature demos, visual pace |
 | **Sunglasses-Reflection Hook** | Text reflected in creator's sunglasses zoom | Motion hooks | Cold-traffic pattern interrupt |
 | **Packing / Prep-With-Me** | Packs a bag/preps a meal, products in context | Vidlo trends | Travel, food, multi-SKU |
-| **Partnership Ad (Boosted Organic)** | Real creator organic run as paid (2026 required for paid/gifted) | Meta Partnership Ads | Whitelisting winners, compliant scaling |
+| **Partnership Ad (Boosted Organic)** | A real creator's post run as a paid ad under both names. Paid or gifted posts also need the paid-partnership label | Meta partnership ads | Whitelisting winners, compliant scaling |
 
 ## 4. Static, graphic and native (27)
 
-| Format | What it is | Example named in research | Best for |
+| Format | What it is | Example named in articles (not watched) | Best for |
 |---|---|---|---|
 | **Editorial Advertorial ("As Featured In")** | Ad styled as news/mag article w/ press logos | Snow, Jones Road, AG1 | Cold traffic, high-consideration |
 | **Skeleton / Wireframe Minimalist** | Bare UI: gray placeholder blocks, extreme whitespace | `unverified` (emerging) | Thumb-stop pattern-interrupt, SaaS |
 | **Meme Ad** | Native meme built for screenshots/shares | Liquid Death; Surreal Cereal | Cold awareness, younger audiences |
-| **Fake iMessage / Text Conversation** | Mocked SMS thread dramatizing an "aha" | Tool-verified; brand-specific `unverified` | Social proof, word-of-mouth sim |
+| **Fake iMessage / Text Conversation** | Mocked SMS thread dramatizing an "aha" | `unverified` (common format made with mock-up tools) | Social proof, word-of-mouth sim |
 | **Tweet / X Screenshot** | Screenshot of praise tweet in feed | Common DTC social-proof | Trust signal, cold audiences |
 | **Reddit-Thread Screenshot** | Reddit post/comment recommending product | Top screenshot tactic | High-skepticism categories |
-| **Comparison Chart / Vs-Table** | "Us vs Them" grid of features/price/ingredients | Mattress brand −38% CPA | Commodity/competitive, MOF |
+| **Comparison Chart / Vs-Table** | "Us vs Them" grid of features/price/ingredients | A mattress brand (named in an article, not checked) | Commodity/competitive, MOF |
 | **Before / After Split** | Side-by-side transformation or problem→solution | Beauty/fitness/home staple | Visual-result products |
 | **Listicle "5 Reasons" Graphic** | Numbered benefits in article layout | Jones Road, Snow, AG1, Hint | Cold pre-sell, education |
 | **Native-UI Mimicry (Post/Notification)** | Looks like an organic post/DM/push | Meta native-blend data | Pattern-interrupt, native scroll-stop |
@@ -134,10 +134,10 @@ Columns: Format | What it is | Example named in research | Best for
 
 ## 5. AI-generated and experimental (20)
 
-| Format | What it is | Example named in research | Best for |
+| Format | What it is | Example named in articles (not watched) | Best for |
 |---|---|---|---|
-| **AI Avatar UGC Spokesperson** | Synthetic actor delivers hook testimonial | Arcads (300+ actors); HeyGen (1,100+) | DR/DTC hook testing, multi-language |
-| **Prompt-to-Ad (Text-to-Video)** | Full ad from a prompt in Sora 2 / Veo 3 / Runway | Kalshi NBA ad ($2K, 48hr, Veo 3) | Buzz launches, rapid variant spin-up |
+| **AI Avatar UGC Spokesperson** | Synthetic actor delivers hook testimonial | Arcads; HeyGen (both sell libraries of AI actors) | DR/DTC hook testing, multi-language |
+| **Prompt-to-Ad (Text-to-Video)** | Full ad from a prompt in Sora 2 / Veo 3 / Runway | Kalshi NBA Finals ad (press reports said it was made with Veo 3 in about two days) | Buzz launches, rapid variant spin-up |
 | **Surreal AI Dreamscape** | Bizarre synthetic imagery owning being "AI" | Kalshi ad (eggs pool, alien kegger) | Shareability, meta-narrative virality |
 | **AI ASMR / "Forbidden Snack"** | Impossible satisfying sensations (glass fruit) | Veo 3 glass-cutting trend | Scroll-stopping TOF, food/beauty |
 | **FOOH / Impossible Scale** | CGI giant product in real streets/landmarks | Maybelline; Jacquemus; Ian Padgham | Beauty, fashion, launch stunts |
@@ -154,25 +154,25 @@ Columns: Format | What it is | Example named in research | Best for
 | **AI "Impossible Scenario"** | Physics-defying scenes only synthetic | Kalshi; Sora 2 realism | Attention-grab TOF |
 | **AI Face-Swap / Deepfake Talking-Head** | Lip-synced face-swap avatars | Face-swap plus lip-sync tools | Personalization at scale (w/ consent) |
 | **AI Ambient-Audio Native** | Video generated WITH native soundscape | Veo 3 native audio | Sound-on, CTV, pre-roll |
-| **AI Advantage+ Variant Swarm** | Auto-gen dozen variants, algo picks winner | Meta Advantage+/Symphony | Performance/DR, creative velocity |
+| **AI Advantage+ Variant Swarm** | Auto-gen dozen variants, algo picks winner | Meta Advantage+ creative; TikTok Symphony | Performance/DR, creative velocity. Many teams keep these auto-generated variants off so they control what runs (see the meta-ad-hygiene skill) |
 | **AI Marketing-Studio Explainer** | End-to-end AI explainer (scenes + VO) | AI explainer generators; Gisteo | SaaS/app demos, education |
 
 ## 6. Native, trend and hybrid (24)
 
-| Format | What it is | Example named in research | Best for |
+| Format | What it is | Example named in articles (not watched) | Best for |
 |---|---|---|---|
 | **CapCut Trending Template** | Drop clips into a viral weekly CapCut template | HeyOrca CapCut tracker | Fast trend-jacking, low-budget DTC |
 | **Trending-Audio Lipsync** | Face-to-cam mouths a viral sound | Later Reels trends | Personality brands, founders |
-| **"POV: you..." Hook** | First frame drops viewer into a scenario | POV guide (+27% interaction) | Pain-point/solution selling |
+| **"POV: you..." Hook** | First frame drops viewer into a scenario | POV hook guides | Pain-point/solution selling |
 | **"Wait For It" Payoff** | Open-loop hook promising a reveal | ugccopilot hooks | Transformations, unboxings |
 | **Text-Hook-First** | Giant caption is the hook over b-roll | Socialync hook library | Faceless brands, silent-scroll |
 | **"Corporate vs Real"** | Polished brand vs messy authentic reality | Employee-takeover trend | Authenticity, B2B, employer brand |
-| **Employee / Team Takeover** | Staff member hosts the ad | Bolt ambassadors (€320K EMV) | Trust, recruiting, service brands |
+| **Employee / Team Takeover** | Staff member hosts the ad | Bolt ambassadors | Trust, recruiting, service brands |
 | **Behind-the-Scenes / Factory Floor** | Raw look inside workshop/warehouse/kitchen | Videotto Reels ideas | Makers, food, craft, "real people" |
 | **"How It's Made" Process** | Step-by-step build start to finish | Videotto Reels ideas | Handmade, craftsmanship story |
 | **Packing Orders ASMR** | Real-time order-packing, crisp sounds | gvpak packaging ASMR | Small-batch ecom, satisfying niche |
 | **"Small Business" Storytime** | Founder narrates origin/struggle over b-roll | Videotto ("people buy from people") | Founder-led, parasocial trust |
-| **Controversy / Hot-Take** | "Unpopular opinion…" contrarian claim | imagine.art (+35–45% retention) | Debate categories, comment-driving |
+| **Controversy / Hot-Take** | "Unpopular opinion…" contrarian claim | imagine.art hook list | Debate categories, comment-driving |
 | **Quiz / Interactive** | "Which one are you?" tap prompt | Straight North IG strategy | Segmentation, engagement, lead |
 | **Countdown / Reveal Series** | Numbered countdown to a reveal | Episodic cliffhangers | Launches, drops, waitlists |
 | **Episodic / Serialized Series** | "Mini-Netflix" recurring cliffhanger reels | Episodic short-form 2026 | Retention, community, complex products |
@@ -183,7 +183,7 @@ Columns: Format | What it is | Example named in research | Best for
 | **Carousel-Swipe Narrative** | Numbered carousel telling a story frame-by-frame | RiseCraft serialized social | Education, storytelling, saves |
 | **Meme-Audio / "Unhinged Brand"** | Chaotic meme persona + trending sound | Duolingo, Nutter Butter, Scrub Daddy | Gen-Z awareness, mascot brands |
 | **Unhinged Mascot Skit** | Anthropomorphized mascot in absurd sketches | Scrub Daddy; Duo the Owl | Brand fame, shareability, mascot IP |
-| **Overlay Reels Ad (native-in-feed)** | Non-intrusive overlay CTA on a Reel (post-loop killed Nov 2025) | Dataslayer Meta formats 2026 | Native conversion without breaking scroll |
+| **Overlay Reels Ad (native-in-feed)** | Overlay call to action on a Reel (Meta changes which Reels ad types exist; check Ads Manager for current options) | Dataslayer Meta formats 2026 | Native conversion without breaking scroll |
 | **Lo-Fi UGC Testimonial** | Handheld natural-light "real person" review | Benly Meta Reels guide | DTC conversion, cold-traffic proof |
 
 ---

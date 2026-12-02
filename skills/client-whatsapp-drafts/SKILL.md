@@ -13,7 +13,7 @@ A method for writing short messages to a client that an account manager or found
 - You owe a client an update after an ad round, a launch, or a problem.
 - You need to ask the client for something (assets, approval, access, stock dates).
 
-Do not use it for decks or audits read aloud on a call. Use the `spoken-client-report` skill for those. Use the `plain-english-copy-gate` skill as the final language check on any draft.
+Do not use it for decks or audits read aloud on a call. Use the [`spoken-client-report`](https://github.com/vishant-art/spoken-client-report) skill for those. Use the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill as the final language check on any draft.
 
 ## Inputs you need
 
@@ -91,7 +91,7 @@ Why: a working label in a client message reads as if it was agreed with them. It
 
 Give the draft inside a fenced code block with no language tag. Never inside a `>` quote.
 
-Why: when the sender copies a quoted block from a chat window, the quote bar comes along as a stray "▎" character in WhatsApp. A code block copies as plain text.
+Why: when the sender copies a quoted block from some chat windows, the quote bar can come along as a stray "▎" character in WhatsApp. A code block copies as plain text.
 
 Under the code block, list the facts you checked and when, so the sender can trust it without redoing the work. List anything you could not check.
 
@@ -106,7 +106,7 @@ Under the code block, list the facts you checked and when, so the sender can tru
 7. No internal labels.
 8. One running ask-list.
 9. Plain code block, never a quote.
-10. Run the `plain-english-copy-gate` skill on the draft before handing it over.
+10. Run the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill on the draft before handing it over.
 
 ## Common traps
 

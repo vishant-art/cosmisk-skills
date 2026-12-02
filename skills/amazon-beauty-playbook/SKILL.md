@@ -170,7 +170,7 @@ Each threshold is tied to economics, so recompute it if price or break-even chan
 - **MRP.** Shoppers read the percentage off MRP. A believable discount works better than an extreme one; a very large discount on a product with few reviews can read as fake. You cannot sell above MRP, and MRP must match the pack.
 - **Coupons.** A 10-15% clip coupon shows a green badge in search and usually lifts CTR. Use it in the first 30-60 days and at festive peaks. Expect TACoS to look worse. Check the coupon fee [check].
 - **Deals.** Lightning and event deals need stock and usually a rating history. Plan them for the hero after 15 or more reviews and FBA stock.
-- **Subscribe & Save.** FBA only. Use it later for repeat-purchase products.
+- **Subscribe & Save.** FBA only in most marketplaces [check for India]. Use it later for repeat-purchase products.
 - **Resellers.** Brand Registry plus a regular check of who else sells your product stops hijackers.
 
 ## 8. Festive calendar (amazon.in)

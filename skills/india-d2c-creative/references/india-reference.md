@@ -46,7 +46,7 @@ Plan the big ones at least 30 days ahead. Shipping cut-offs matter more than the
 | Navratri and Durga Puja | Sep-Oct | Colours by day for Navratri, outfits that move for garba |
 | Eid | Varies by year | Family and modest wear, delivery before the day |
 | Raksha Bandhan | Aug | Gifts for a sister or brother, gift sets |
-| Karwa Chauth | Oct | Red and bridal tones, couple looks |
+| Karwa Chauth | Oct-Nov | Red and bridal tones, couple looks |
 | Holi | Mar | White outfits, what survives colour |
 | Ganesh Chaturthi | Aug-Sep | Yellow and red, family puja |
 | Onam | Aug-Sep | Kasavu sarees, Kerala whites and gold |

@@ -36,8 +36,14 @@ def main():
     ap.add_argument("--power", type=float, default=0.8)
     ap.add_argument("--daily-visitors", type=float, help="visitors a day that reach the tested page (both sides together)")
     a = ap.parse_args()
+    if not (0 < a.base < 1):
+        ap.error("--base must be a rate between 0 and 1, e.g. 0.02 for 2%")
+    if a.lift == 0 or not (0 < a.base * (1 + a.lift) < 1):
+        ap.error("--lift must be non-zero and keep the new rate between 0 and 1, e.g. 0.5 for +50%")
+    if not (0 < a.alpha < 1) or not (0 < a.power < 1):
+        ap.error("--alpha and --power must be between 0 and 1")
     n, p2 = per_side(a.base, a.lift, a.alpha, a.power)
-    print(f"From {a.base:.2%} to {p2:.2%} (+{a.lift:.0%}): {n:,} visitors per side, {2 * n:,} in total")
+    print(f"From {a.base:.2%} to {p2:.2%} ({a.lift:+.0%}): {n:,} visitors per side, {2 * n:,} in total")
     if a.daily_visitors:
         days = 2 * n / a.daily_visitors
         print(f"At {a.daily_visitors:,.0f} visitors a day that takes about {math.ceil(days)} days.")

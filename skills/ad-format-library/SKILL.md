@@ -7,7 +7,7 @@ description: A catalogue of about 150 ad execution formats (animation, live acti
 
 A format is a production style: how an ad is made and how it looks (stop-motion, street interview, fake text thread, slow-motion macro). An angle is what the ad says (price, proof, problem, gift). This skill is about formats. The full catalogue is in `references/formats.md`.
 
-Why keep them apart: when a brand says "we need new creative", it usually means every ad looks alike, even if the messages differ. Meta's delivery system groups ads that look similar, so ten new angles in the same format often behave like one ad. Changing the format is what gives the system something new to test.
+Why keep them apart: when a brand says "we need new creative", it usually means every ad looks alike, even if the messages differ. Meta says ads that look too similar can be grouped together in delivery, so ten new angles in the same format can behave like one ad. Changing the format is what gives the system something new to test.
 
 ## When to use
 
@@ -15,7 +15,7 @@ Why keep them apart: when a brand says "we need new creative", it usually means 
 - Planning a new batch of ads and you want each concept to be made in a different way.
 - A brand asks "what else could we make?" and you need a list grounded in real ads.
 
-Do not use it to choose the message. Pick angles from customer research and account data first, then use this skill to choose how to make each one. For turning a chosen format into a shootable script, pair it with the `creative-concept-brief` skill. For finding live references, use `competitor-ad-research`.
+Do not use it to choose the message. Pick angles from customer research and account data first, then use this skill to choose how to make each one. For turning a chosen format into a shootable script, pair it with the [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief) skill. For finding live references, use [`competitor-ad-research`](https://github.com/vishant-art/competitor-ad-research).
 
 ## Inputs you need
 
@@ -65,7 +65,7 @@ Rules:
 - **Watch past the thumbnail.** Sample at least three frames from every video. In our own research several thumbnails suggested a bold format and the frames showed a standard creator video.
 - **Look outside the category.** Many formats that are new to a category already run elsewhere. If no brand in the category uses a format, that is a gap the brand can own, and the reference has to come from another category. The mechanic is what you copy. The category does not matter.
 
-The `competitor-ad-research` skill covers searching the Ad Library by country, ranking by days live and downloading by library ID.
+The [`competitor-ad-research`](https://github.com/vishant-art/competitor-ad-research) skill covers searching the Ad Library by country, ranking by days live and downloading by library ID.
 
 ### 5. Hand over as concepts
 
@@ -77,7 +77,7 @@ For each pick, write one short block:
 - Which angle it carries.
 - Why it fits (the answer from step 3).
 
-Then hand the chosen ones to `creative-concept-brief` for the full shoot brief.
+Then hand the chosen ones to [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief) for the full shoot brief.
 
 ## Rules and why
 

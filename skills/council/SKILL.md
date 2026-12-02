@@ -59,7 +59,7 @@ Not for questions of fact ("what is our refund rate?") or for tasks where the us
 Question: "Should we add a cash-on-delivery option to the store?" (Example numbers: 300 orders a month, prepaid only, 2% return rate.)
 
 - **Skeptic:** Cash-on-delivery orders are refused at the door far more often than prepaid ones. If even 15% of new COD orders come back, the shipping both ways eats the margin on those orders.
-- **Optimist:** Many first-time buyers will not pay upfront for a brand they do not know. If COD adds 20% more first orders, that is about 60 extra orders a month.
+- **Optimist:** Many first-time buyers will not pay upfront for a brand they do not know. If COD lifts orders by 20%, that is about 60 extra orders a month.
 - **Operator:** The courier needs a COD contract, payouts arrive 7-10 days later, and someone has to call to confirm each COD order before it ships. That is about an hour a day.
 - **Contrarian:** Everyone is weighing extra orders. The cheaper test is a small prepaid discount to see how many buyers were blocked by paying upfront in the first place.
 - **Advisor:** The upside is real but the refusal rate decides it, and you do not know yours. Test COD on orders under a price limit, with a confirmation call, for four weeks.

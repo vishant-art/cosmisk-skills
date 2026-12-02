@@ -61,7 +61,7 @@ A 15-second ad for [kurta set / co-ord set] worn through one work day.
 
 0-2 s: She checks the time on her phone at the door, in the [product].
 2-10 s: The same outfit at four moments: walking to the office with coffee, in a meeting, after work with friends, at dinner.
-10-13 s: Close-up of the fabric moving as she sits and stands; it does not crease.
+10-13 s: Close-up of the fabric moving as she sits and stands [show "does not crease" only if the real fabric does not; better filmed than generated].
 13-15 s: Space for price and free shipping threshold.
 
 Setting: urban India: a modern flat, a glass office, a cafe.

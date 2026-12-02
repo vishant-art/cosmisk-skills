@@ -1,6 +1,6 @@
 # The 20 AI design tells
 
-Each tell is something a visitor reads, often without knowing why, as "an AI built this page". The first eleven come from a widely shared design breakdown of AI-built landing pages. The rest come from our own design reviews of SaaS screens and landing pages that were rejected.
+Each tell is something a visitor reads, often without knowing why, as "an AI built this page". The first eleven come from a design breakdown of AI-built landing pages that was shared widely online (not linked here; treat its rankings as one reviewer's view, not a measured study). The rest come from our own design reviews of SaaS screens and landing pages that were rejected.
 
 For each tell: what it looks like, why it reads as AI, how to check, and what to do instead. The weight is what `scripts/slop-score.js` subtracts from 100 for the first hit (repeat hits cost a little more, capped at twice the weight). Tells marked "manual" are not counted by the script; you score them by eye.
 
@@ -8,7 +8,7 @@ For each tell: what it looks like, why it reads as AI, how to check, and what to
 
 ### 1. Tiny all-caps eyebrows above headings (weight 10)
 - Looks like: a 11 to 13 px uppercase, letter-spaced label ("FEATURES", "HOW IT WORKS") above every heading.
-- Why: found on the large majority of AI-generated pages. It is a default, so it signals a default.
+- Why: very common on AI-generated pages. It is a default, so it signals a default.
 - Check: any text 13.5 px or smaller, uppercase, letter-spacing 0.4 px or more.
 - Instead: let the heading stand alone. If a section needs a label, make it part of the heading in normal case.
 
@@ -54,7 +54,7 @@ For each tell: what it looks like, why it reads as AI, how to check, and what to
 
 ### 9. One italic word in the headline (weight 8)
 - Looks like: "Build ads that *actually* sell", often in a second colour.
-- Why: about half of AI-generated sites do it.
+- Why: a common AI-generator habit.
 - Check: an `em` or `i` inside an h1 to h3, or an italic heading.
 - Instead: let the sentence carry the emphasis. If a brand system asks for it, flag the conflict to the owner instead of silently keeping or dropping it.
 

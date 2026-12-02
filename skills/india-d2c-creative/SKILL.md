@@ -14,9 +14,9 @@ Ad scripts and generation prompts for Indian direct-to-consumer brands. It is st
 - You are reviewing someone else's India ad and want a checklist.
 
 Pair it with:
-- `creative-concept-brief` when you need full concept sheets with a watched reference ad and a shot table.
-- `plain-english-copy-gate` before any line goes to the brand or on screen.
-- `talking-head-ad-edit` once a creator has filmed the script.
+- [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief) when you need full concept sheets with a watched reference ad and a shot table.
+- [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) before any line goes to the brand or on screen.
+- [`talking-head-ad-edit`](https://github.com/vishant-art/talking-head-ad-edit) once a creator has filmed the script.
 
 ## Inputs you need
 
@@ -24,7 +24,7 @@ Pair it with:
 - The brand's real trust facts: does it offer COD, how many days for returns, which pin codes it delivers to, review count and rating, years in business. Only use what the brand can prove.
 - The occasion and the date it ends (Diwali date, last delivery date before the festival).
 - Who the ad is for (age band, city tier, language) and where it will run (Reels, Stories, feed).
-- One reference ad that has run for a while in Meta Ad Library, if you can find one. See `creative-concept-brief`.
+- One reference ad that has run for a while in Meta Ad Library, if you can find one. See [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief).
 
 ## What makes India D2C ads different
 
@@ -127,13 +127,13 @@ Use the template in `references/prompt-templates.md`. Rules that matter:
 
 ### 7. Check before sending
 
-Run the script and every on-screen line through `plain-english-copy-gate`. Then the checklist at the end of this file.
+Run the script and every on-screen line through [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate). Then the checklist at the end of this file.
 
 ## Platform notes
 
 | Placement | Format | Notes |
 |---|---|---|
-| Instagram Reels and Stories | 9:16 | Hook in the first second. Keep text inside the safe zone (away from the top 14% and bottom 20%). |
+| Instagram Reels and Stories | 9:16 | Hook in the first second. Keep text inside the safe zone (as a rough guide, away from the top 14% and bottom 20%; on Reels the caption and buttons can cover more of the bottom, so check the platform's current safe-zone overlay). |
 | Facebook and Instagram feed | 4:5 or 1:1 | Captions on: many people watch with the sound off. |
 | YouTube Shorts | 9:16 | Shorts can run up to 3 minutes; keep ads well under 60 seconds. |
 | WhatsApp Status | 9:16, up to 60 s (check the current limit) | A "reply to order" line works if the brand answers WhatsApp quickly. |
@@ -164,7 +164,7 @@ Spoken script (paragraph first):
 
 > "Diwali puja ke liye abhi tak kuch liya nahi? Toh yeh dekho. This is a crepe silk set, and the gold work on the neckline is done by hand, isliye light mein itna achha dikhta hai. Kurta, pant, dono saath aate hain, XS se XL tak. Site pe abhi ₹2,899 hai, MRP ₹3,999 tha. Cash on delivery bhi hai, aur fit nahi hua toh 7 din mein return kar sakte ho. Bas 25 October tak order karna, tab Diwali se pehle pahunch jayega."
 
-About 83 words, which runs a little over 20 seconds at a steady Hinglish pace. If the take runs long, cut the sizes line.
+About 83 words. At a Hinglish pace of about 3.5 words a second that is about 24 seconds, a few seconds over the 20-second target, so time the first take. If it runs long, cut the sizes line.
 
 Shot table (shortened):
 
@@ -191,7 +191,7 @@ What changed from a weak first draft: the opening "Light up your Diwali look!" b
 - [ ] Product, prints and labels come from real photos, not generated.
 - [ ] Prices and dates added in the edit, checked at phone size.
 - [ ] The festival end date is noted so the ad is switched off on time.
-- [ ] Passed `plain-english-copy-gate`.
+- [ ] Passed [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate).
 
 ## What good output looks like
 

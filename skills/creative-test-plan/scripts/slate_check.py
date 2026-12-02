@@ -19,9 +19,11 @@ No network calls. Standard library only.
 """
 import argparse
 import csv
+import statistics
 import sys
 from collections import Counter, defaultdict
 
+MIN_IMPRESSIONS = 5000
 AWARENESS = ["unaware", "problem", "solution", "product"]
 
 
@@ -113,21 +115,26 @@ def read_results(rows, target_cpp, days, min_days):
         parsed.append((r["ad"], hook, hold, ctr, cpp, buys, spend))
         holds.append(hold); ctrs.append(ctr)
     if not parsed:
+        out.append("no readable rows: check the file has a header and at least one ad")
         return out
-    med = lambda xs: sorted(xs)[len(xs) // 2]
+    med = statistics.median
     mh, mc = med(holds), med(ctrs)
     if days is not None and days < min_days:
         out.append(f"WARNING: only {days} day(s) of data; wait for {min_days} before judging.")
     out.append(f"{'ad':<14}{'hook%':>7}{'hold%':>7}{'ctr%':>7}{'cpp':>9}{'buys':>6}  read")
     for ad, hook, hold, ctr, cpp, buys, spend in parsed:
-        if hook < 20:
+        if imp < MIN_IMPRESSIONS:
+            read = f"not tested yet: under {MIN_IMPRESSIONS:,} impressions, move to a second ad set or next round"
+        elif hook < 20:
             read = "hook problem: first second failed, rewrite hooks on this body"
         elif hold < mh * 0.8:
             read = "hold problem: proof lands late or weak, move it before 8 s"
         elif ctr < mc * 0.8:
             read = "CTR problem: watched but not sold, check offer and call to action"
         elif cpp is None:
-            read = "no purchases yet" + ("" if spend < (target_cpp or 0) * 2 else ", spent over 2x target: likely cut")
+            read = "no purchases yet" + (", spent over 2x target: likely cut" if target_cpp and spend >= target_cpp * 2 else "")
+        elif not target_cpp:
+            read = "funnel numbers fine: pass --target-cpp to judge cost per purchase"
         elif target_cpp and cpp <= target_cpp:
             read = "winner candidate: give it 5 new hooks on the same body"
         elif target_cpp and cpp > target_cpp * 1.5:

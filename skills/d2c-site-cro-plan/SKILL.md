@@ -10,7 +10,7 @@ Ads can only bring people to the page. When add-to-cart is low, checkouts stall 
 ## When to use
 
 - Ad clicks are fine but sales per visit are low.
-- Before scaling spend on a new brand (pair with `revenue-target-growth-plan`; its audit-first variant often finds the page is the leak).
+- Before scaling spend on a new brand (pair with [`revenue-target-growth-plan`](https://github.com/vishant-art/revenue-target-growth-plan); its audit-first variant often finds the page is the leak).
 - When the brand asks "what should our developer change?"
 - For lead-generation stores (jewellery, furniture, services) where the goal is a booking, chat or call.
 
@@ -35,7 +35,7 @@ A table with four columns: **What the site says | Where | The problem | What to 
 - Reviews typed into the theme while the review app shows zero. Star counts higher than the number of orders.
 - Result percentages with no study behind them, or different numbers on different pages.
 - Ingredient-supplier data shown as the product's own result.
-- Regulator words that are wrong ("FDA approved" for a cosmetic, where the regulator licenses and does not approve).
+- Regulator words that are wrong ("FDA approved" on a cosmetic: cosmetic regulators register products or license makers; they do not approve the product).
 - Treatment claims cosmetics cannot make (named skin conditions, "fights acne"), pregnancy-safety claims, "the only".
 - Prices that differ between the homepage card, the product page and checkout. Return windows that differ between pages.
 
@@ -115,4 +115,4 @@ Example store (made up): one night cream, ad visitors convert at 0.8%, add-to-ca
 
 ## What good output looks like
 
-A shared document the brand's developer and designer can work from: a two-line "how to read it" (red label = the brand today, green = a reference; these are directions, the design team decides the final look), the order of work, what is already good, then the sections above with one picture each, the change list, and the reference pages with dates. `templates/cro-plan.html` gives the structure with placeholder content. Pair with `ai-design-tells-gate` when the brand is redesigning, and `plain-english-copy-gate` for the copy you propose.
+A shared document the brand's developer and designer can work from: a two-line "how to read it" (red label = the brand today, green = a reference; these are directions, the design team decides the final look), the order of work, what is already good, then the sections above with one picture each, the change list, and the reference pages with dates. `templates/cro-plan.html` gives the structure with placeholder content. Pair with [`ai-design-tells-gate`](https://github.com/vishant-art/ai-design-tells-gate) when the brand is redesigning, and [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) for the copy you propose.

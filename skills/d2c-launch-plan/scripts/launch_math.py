@@ -37,6 +37,12 @@ def main():
     if not (0 < a.margin < 1):
         print("--margin must be between 0 and 1, e.g. 0.55")
         return 1
+    if a.monthly_budget <= 0 or a.aov <= 0 or a.days <= 0 or a.min_orders_3d <= 0:
+        print("--monthly-budget, --aov, --days and --min-orders-3d must be above 0")
+        return 1
+    if not (0 <= a.test_share <= 1):
+        print("--test-share must be between 0 and 1, e.g. 0.3")
+        return 1
     c = (a.currency + " ") if a.currency else ""
 
     profit_per_order = a.aov * a.margin - a.other_costs

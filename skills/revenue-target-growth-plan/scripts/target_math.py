@@ -6,7 +6,8 @@ Prints, for one month:
   - ad spend needed per day and per month at each ratio you give (store sales / ad spend)
   - profit check against the break-even ratio
   - orders and units needed (from average order value and units per order)
-  - stock gap and the last date to place a reorder (from lead time)
+  - stock gap, the day stock runs out at the target pace, and the last date to
+    place a reorder so it lands by then (from lead time)
   - new ads needed per week to keep enough winners live
   - gap against the best run the account has already proved
 
@@ -46,7 +47,10 @@ def main():
     print(f"Target {a.target:,.0f} in {a.days} days = {daily:,.0f} store sales a day")
     print()
     print("Ad spend needed:")
-    for r in [float(x) for x in a.ratios.split(",")]:
+    ratios = [float(x) for x in a.ratios.split(",")]
+    if any(r <= 0 for r in ratios) or a.days <= 0:
+        ap.error("--ratios and --days must be above 0")
+    for r in ratios:
         spend = daily / r
         line = f"  at {r:.2f}: {spend:,.0f} a day, {spend * a.days:,.0f} for the month"
         if a.breakeven:
@@ -69,10 +73,13 @@ def main():
                 print(f"Stock:  {a.stock:,.0f} on hand covers {a.stock / units * a.days:,.0f} days; short by {gap:,.0f} units")
             else:
                 print(f"Stock:  {a.stock:,.0f} covers the month with {-gap:,.0f} spare")
-            if a.lead_days and a.month_start:
+            if a.lead_days and a.month_start and units > 0:
                 start = dt.date.fromisoformat(a.month_start)
-                order_by = start - dt.timedelta(days=a.lead_days)
-                print(f"Reorder: to land by {start}, order by {order_by} ({a.lead_days} days lead time)")
+                # Stock lasts stock / (units per day) days from the month start; the reorder must land by then.
+                runs_out = start + dt.timedelta(days=math.floor(a.stock / (units / a.days)))
+                order_by = runs_out - dt.timedelta(days=a.lead_days)
+                print(f"Reorder: stock runs out around {runs_out} at this pace; to land by then, "
+                      f"order by {order_by} ({a.lead_days} days lead time)")
 
     if a.winners and a.ad_life_days and a.hit_rate:
         replaced_per_week = a.winners / (a.ad_life_days / 7)

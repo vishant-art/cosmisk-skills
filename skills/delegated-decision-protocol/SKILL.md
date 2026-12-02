@@ -14,7 +14,7 @@ An agent that asks about everything wastes the owner's time. An agent that acts 
 - Your draft report ends in a question like "Should I apply this?".
 - You are unsure whether a move is yours to make.
 
-Pair it with the `meta-campaign-proposal-check` skill for new campaigns and the `meta-ad-round` skill for daily ad changes.
+Pair it with the [`meta-campaign-proposal-check`](https://github.com/vishant-art/meta-campaign-proposal-check) skill for new campaigns and the [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) skill for daily ad changes.
 
 ## The default split
 
@@ -38,7 +38,7 @@ Write the delegation into each client's state file:
 Delegation (set 2026-01-10 by owner):
 - Ad changes: delegated. Act, then report.
 - Safety net: stop raising and report if store sales / ad spend for the last 3 days falls below 4.5 (example).
-- Spend ceiling: total daily spend up to 2,00,000 (example) without asking.
+- Spend ceiling: total daily spend up to 200,000 (example) without asking.
 - Still ask: new campaigns, new creatives, pausing the main sales campaign.
 ```
 
@@ -116,7 +116,7 @@ No closing question. If something needs the owner, put it in its own line: "Need
 
 All numbers are examples.
 
-State file: ad changes delegated; safety net 4.5; spend ceiling 2,00,000 a day; ask before new campaigns.
+State file: ad changes delegated; safety net 4.5; spend ceiling 200,000 a day; ask before new campaigns.
 
 Round result:
 

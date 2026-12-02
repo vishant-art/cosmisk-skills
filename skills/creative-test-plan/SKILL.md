@@ -8,9 +8,9 @@ description: Plan a first round of video ad tests for one product: one main pain
 A test plan answers four questions before anyone shoots: what are we betting on, which ads test that bet, what footage do we need to make them, and how will we know which one won. It is written for one product (or one tight product line) on a new or stale account.
 
 Pair it with:
-- `creative-concept-brief` to write each concept in full (reference ad, hooks, shot table).
-- `content-production-plan` to turn the slate into shoot kits, an assembly map and a delivery schedule.
-- `meta-campaign-proposal-check` before the launch structure goes live.
+- [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief) to write each concept in full (reference ad, hooks, shot table).
+- [`content-production-plan`](https://github.com/vishant-art/content-production-plan) to turn the slate into shoot kits, an assembly map and a delivery schedule.
+- [`meta-campaign-proposal-check`](https://github.com/vishant-art/meta-campaign-proposal-check) before the launch structure goes live.
 
 ## When to use
 
@@ -18,7 +18,7 @@ Pair it with:
 - An account has run out of winners and needs a fresh round with a clear reason behind each ad.
 - Someone asks "what should we test next?" and the answer needs to be more than a list of hooks.
 
-Do not use it for a single concept (use `creative-concept-brief`) or for static ads only.
+Do not use it for a single concept (use [`creative-concept-brief`](https://github.com/vishant-art/creative-concept-brief)) or for static ads only.
 
 ## Inputs you need
 
@@ -115,7 +115,7 @@ Run `scripts/slate_check.py slate` on the slate CSV. It flags missing awareness 
 
 One row per creator: who she needs to be (age, life, skin or body type, comfort on camera), the concept she owns, and the editor builds her raw footage also feeds.
 
-Cast for the angle. Follower count matters less than whether she is believably the person in the angle. If two creators read as the same person, one test slot is wasted. For finding real creators, use `ugc-creator-shortlist`.
+Cast for the angle. Follower count matters less than whether she is believably the person in the angle. If two creators read as the same person, one test slot is wasted. For finding real creators, use [`ugc-creator-shortlist`](https://github.com/vishant-art/ugc-creator-shortlist).
 
 ### 9. Write the raw shot list
 
@@ -158,7 +158,7 @@ A checklist the plan must pass before it goes to the brand:
 - No clinical or expert language unless the brand supplies documentation.
 - The offer line signed off by the brand before any call to action is recorded.
 
-Run the brief and slate through `plain-english-copy-gate` before sending.
+Run the brief and slate through [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) before sending.
 
 ### 12. Timeline
 
@@ -177,7 +177,7 @@ Read the metrics in this order. Each one points to a different fix.
 | Outbound CTR | Compare within the slate | Offer or call to action. They watched and were not sold. |
 | Cost per purchase | Against the brand's target | This one decides whether a concept keeps running. |
 
-`scripts/slate_check.py read results.csv --target-cpp 600` prints these per ad with a one-line diagnosis.
+`scripts/slate_check.py read results.csv --target-cpp 600` prints these per ad with a one-line diagnosis. Ads under 5,000 impressions are marked "not tested yet". Without `--target-cpp` it reads the funnel only and does not judge cost. The 25-30% and 20% hook-rate lines are rules of thumb; your own account's past hook rates are a better bar once you have them.
 
 Round two: the winner gets about five new hooks on the same body (this is why each creator shot three hook takes). A proven body with a new first second is usually the cheapest next test. A losing angle with a decent hook rate is retired; if people watched and still did not buy, the angle is wrong.
 

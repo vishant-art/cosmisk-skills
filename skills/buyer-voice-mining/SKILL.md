@@ -11,7 +11,7 @@ A method for building a quote bank from what buyers of a service or product actu
 
 - Before rewriting a homepage, an offer, pricing or a sales script.
 - When a business wants to know why customers leave, or why leads do not convert.
-- As step 6 of the `agency-positioning-research` skill.
+- As step 6 of the [`agency-positioning-research`](https://github.com/vishant-art/agency-positioning-research) skill.
 
 It works for any category. The examples below come from research into what D2C brand founders say about performance marketing agencies.
 

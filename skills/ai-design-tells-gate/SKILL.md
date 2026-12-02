@@ -95,11 +95,11 @@ Record or step through hover, scroll and open/close states. Confirm nothing loop
 - **Study references at full size and in motion, across 4 or 5 products.** Copying one reference's surface (its line style, its font) misses its colour system and its motion.
 - **Industry-grade by default for data screens.** A grey app background with white surfaces, coloured status badges with icons, key numbers as tiles with meters. Black-and-white pages with plain lists read as unfinished.
 - **Raise brand conflicts with the owner.** If an approved brand guide asks for a tell (for example, one italic word in the headline), ask before keeping or dropping it.
-- **Copy counts.** Run the words on the page through the `plain-english-copy-gate` skill. A clean layout with "Unlock seamless growth" on it still reads as AI.
+- **Copy counts.** Run the words on the page through the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill. A clean layout with "Unlock seamless growth" on it still reads as AI.
 
 ## Common traps
 
-- Treating 100/100 as approval. The script measures ten tells. Fonts, photos, colour roles and fake content need your eyes.
+- Treating 100/100 as approval. The script measures eleven tells. Fonts, photos, colour roles and fake content need your eyes.
 - Scoring only the hero. Tells pile up in pricing tables, footers and empty states.
 - Checking at one width. A page can score 90 at 1440 and break at 390.
 - Fixing by swapping one default for another (three cards become four cards, gradient becomes glow).
@@ -108,12 +108,12 @@ Record or step through hover, scroll and open/close states. Confirm nothing loop
 ## Worked example
 
 A SaaS landing page, before:
-- slop-score 54/100 at 1440. Tells: eyebrows 7, threeCards 2, arrows 9, statRow 1, italicHeadline 1, loops 1 (pulsing dot). Numbers as text 31, visual marks 0.
-- Manual: purple-to-blue gradient hero (5), "AI-powered" in the headline (12), brand orange used on buttons, tags, links and chart lines (19).
+- slop-score 23/100 at 1440. Tells: eyebrows 7, threeCards 2, arrows 9, statRow 1, italicHeadline 1, loops 1 (pulsing dot), gradients 1 (purple-to-blue hero). Numbers as text 31, visual marks 0.
+- Manual: "AI-powered" in the headline (12), brand orange used on buttons, tags, links and chart lines (19).
 
-Changes: removed eyebrows and put the section names into the headings; replaced the two three-card rows with one product screenshot showing a real report and a short sentence under it; arrows kept only on the one "Start free trial" button; stat row replaced by one sourced line ("Example: 1,240 brands scanned in November"); pulsing dot removed; orange kept for the main button only; the key comparison turned into a small bar chart.
+Changes: removed eyebrows and put the section names into the headings; replaced the two three-card rows with one product screenshot showing a real report and a short sentence under it; arrows kept only on the one "Start free trial" button; stat row replaced by one sourced line ("Example: 1,240 brands scanned in November"); pulsing dot removed; italic word taken out of the headline; gradient hero replaced by a flat background; orange kept for the main button only; the key comparison turned into a small bar chart.
 
-After: slop-score 96/100 at 1440, 94/100 at 390. Manual tells: none found. Crops reviewed at 1440 and 390: the chart's labels overlapped at 390, fixed by moving them below the bars.
+After: slop-score 94/100 at 1440 and at 390 (the 6 points lost are the one arrow kept on purpose). Manual tells: none found. Crops reviewed at 1440 and 390: the chart's labels overlapped at 390, fixed by moving them below the bars.
 
 ## What good output looks like
 
